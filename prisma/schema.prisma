@@ -1,0 +1,48 @@
+// This is your Prisma schema file,
+// learn more about it in the docs: https://pris.ly/d/prisma-schema
+
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "sqlite"
+  url      = env("DATABASE_URL")
+}
+
+model Assessment {
+  id              String    @id @default(cuid())
+  token           String    @unique
+
+  // Intake data
+  name            String?
+  pronouns        String?
+  ageRange        String?
+
+  // Assessment data
+  responses       String    @default("[]") // JSON string of item responses
+  scores          String?   // JSON string of computed scores
+
+  // Validity flags
+  validityFlags   String?   // JSON string of validity check results
+
+  // Status tracking
+  status          String    @default("in_progress") // in_progress | completed
+  currentModule   Int?      @default(0)
+  currentItemId   String?
+  assessmentMode  String    @default("full_assessment")
+  assessmentPackVersion String @default("v1")
+
+  // Report data
+  reportGenerated Boolean   @default(false)
+  reportData      String?   // JSON string of generated narrative sections
+
+  // Timestamps
+  createdAt       DateTime  @default(now())
+  updatedAt       DateTime  @updatedAt
+  expiresAt       DateTime
+  completedAt     DateTime?
+
+  @@index([token])
+  @@index([expiresAt])
+}

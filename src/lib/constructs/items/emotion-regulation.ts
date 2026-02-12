@@ -1,0 +1,212 @@
+/**
+ * Emotion Regulation Items (24 items)
+ * Original proxy items based on DERS (Difficulties in Emotion Regulation Scale) concepts
+ * Includes crisis-flag items for safety monitoring
+ */
+
+import { AssessmentItem } from '@/lib/types/assessment';
+
+export const emotionRegulationItems: AssessmentItem[] = [
+  // EMOTIONAL CLARITY (6 items)
+  {
+    id: 'emoclarity_1',
+    text: 'I am clear about what emotions I am feeling.',
+    construct: 'emotionalClarity',
+    reversed: false,
+    type: 'likert5',
+    module: 4,
+  },
+  {
+    id: 'emoclarity_2',
+    text: 'I have difficulty making sense of my feelings.',
+    construct: 'emotionalClarity',
+    reversed: true,
+    type: 'likert5',
+    module: 4,
+  },
+  {
+    id: 'emoclarity_3',
+    text: 'I can usually identify why I feel a certain way.',
+    construct: 'emotionalClarity',
+    reversed: false,
+    type: 'likert5',
+    module: 4,
+  },
+  {
+    id: 'emoclarity_4',
+    text: 'My emotions confuse me.',
+    construct: 'emotionalClarity',
+    reversed: true,
+    type: 'likert5',
+    module: 4,
+  },
+  {
+    id: 'emoclarity_5',
+    text: 'I can distinguish between different feelings I experience.',
+    construct: 'emotionalClarity',
+    reversed: false,
+    type: 'likert5',
+    module: 4,
+  },
+  {
+    id: 'emoclarity_6',
+    text: 'I often feel emotionally overwhelmed without knowing why.',
+    construct: 'emotionalClarity',
+    reversed: true,
+    type: 'likert5',
+    module: 4,
+  },
+
+  // EMOTIONAL ACCEPTANCE (6 items)
+  {
+    id: 'emoaccept_1',
+    text: 'When I am upset, I acknowledge my emotions without judging them.',
+    construct: 'emotionalAcceptance',
+    reversed: false,
+    type: 'likert5',
+    module: 4,
+  },
+  {
+    id: 'emoaccept_2',
+    text: 'I feel ashamed or guilty when I have certain emotions.',
+    construct: 'emotionalAcceptance',
+    reversed: true,
+    type: 'likert5',
+    module: 4,
+  },
+  {
+    id: 'emoaccept_3',
+    text: 'I allow myself to experience my emotions without trying to change them right away.',
+    construct: 'emotionalAcceptance',
+    reversed: false,
+    type: 'likert5',
+    module: 4,
+  },
+  {
+    id: 'emoaccept_4',
+    text: 'I believe that feeling bad is wrong or unacceptable.',
+    construct: 'emotionalAcceptance',
+    reversed: true,
+    type: 'likert5',
+    module: 4,
+  },
+  {
+    id: 'emoaccept_5',
+    text: 'I give myself permission to feel however I feel.',
+    construct: 'emotionalAcceptance',
+    reversed: false,
+    type: 'likert5',
+    module: 4,
+  },
+  {
+    id: 'emoaccept_6',
+    text: 'I criticize myself for having negative emotions.',
+    construct: 'emotionalAcceptance',
+    reversed: true,
+    type: 'likert5',
+    module: 4,
+  },
+
+  // IMPULSE CONTROL (6 items)
+  {
+    id: 'impulse_1',
+    text: 'When upset, I can still control my behavior.',
+    construct: 'impulseControl',
+    reversed: false,
+    type: 'likert5',
+    module: 4,
+  },
+  {
+    id: 'impulse_2',
+    text: 'I have difficulty controlling my actions when I feel strong emotions.',
+    construct: 'impulseControl',
+    reversed: true,
+    type: 'likert5',
+    module: 4,
+  },
+  {
+    id: 'impulse_3',
+    text: 'I can pause and think before acting, even when I am emotional.',
+    construct: 'impulseControl',
+    reversed: false,
+    type: 'likert5',
+    module: 4,
+  },
+  {
+    id: 'impulse_4',
+    text: 'When distressed, I lose control over my impulses.',
+    construct: 'impulseControl',
+    reversed: true,
+    type: 'likert5',
+    module: 4,
+  },
+  {
+    id: 'impulse_5',
+    text: 'I can resist urges to do things I might regret when I am upset.',
+    construct: 'impulseControl',
+    reversed: false,
+    type: 'likert5',
+    module: 4,
+  },
+  {
+    id: 'impulse_6',
+    text: 'My emotions feel out of control.',
+    construct: 'impulseControl',
+    reversed: true,
+    type: 'likert5',
+    module: 4,
+  },
+
+  // RUMINATION (6 items, includes crisis flags)
+  {
+    id: 'rumination_1',
+    text: 'I have trouble letting go of negative thoughts.',
+    construct: 'rumination',
+    reversed: false,
+    type: 'likert5',
+    module: 4,
+  },
+  {
+    id: 'rumination_2',
+    text: 'When something bad happens, I can move on relatively quickly.',
+    construct: 'rumination',
+    reversed: true,
+    type: 'likert5',
+    module: 4,
+  },
+  {
+    id: 'rumination_3',
+    text: 'I replay upsetting events over and over in my mind.',
+    construct: 'rumination',
+    reversed: false,
+    type: 'likert5',
+    module: 4,
+    crisisFlag: true,
+  },
+  {
+    id: 'rumination_4',
+    text: 'I spend a lot of time thinking about how sad or anxious I feel.',
+    construct: 'rumination',
+    reversed: false,
+    type: 'likert5',
+    module: 4,
+    crisisFlag: true,
+  },
+  {
+    id: 'rumination_5',
+    text: 'I can shift my attention away from distressing thoughts.',
+    construct: 'rumination',
+    reversed: true,
+    type: 'likert5',
+    module: 4,
+  },
+  {
+    id: 'rumination_6',
+    text: 'Negative thoughts consume much of my mental energy.',
+    construct: 'rumination',
+    reversed: false,
+    type: 'likert5',
+    module: 4,
+    crisisFlag: true,
+  },
+];

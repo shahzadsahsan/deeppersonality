@@ -1,26 +1,161 @@
 @import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
 
 :root {
-  --background: #ffffff;
-  --foreground: #171717;
+  --background: #f2f2f7;
+  --foreground: #0f172a;
+  --surface: #ffffff;
+  --surface-2: #eef2ff;
+  --border: #d1d5db;
+  --muted: #6b7280;
+  --primary: #007aff;
+  --primary-foreground: #ffffff;
+  --radius-card: 16px;
+}
+
+.dark {
+  --background: #000000;
+  --foreground: #f8fafc;
+  --surface: #111827;
+  --surface-2: #1f2937;
+  --border: #374151;
+  --muted: #9ca3af;
+  --primary: #0a84ff;
+  --primary-foreground: #ffffff;
 }
 
 @theme inline {
   --color-background: var(--background);
   --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
+  --font-sans: "SF Pro Text", "SF Pro Display", "Avenir Next", "Segoe UI", Arial, sans-serif;
+  --font-mono: "SF Mono", "Menlo", "Monaco", monospace;
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
+html,
+body {
+  min-height: 100%;
 }
 
 body {
   background: var(--background);
   color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  font-family: var(--font-sans);
+}
+
+.ios-webview body,
+body.ios-webview {
+  overscroll-behavior-y: none;
+}
+
+.safe-top {
+  padding-top: max(env(safe-area-inset-top), 12px);
+}
+
+.safe-bottom {
+  padding-bottom: max(env(safe-area-inset-bottom), 12px);
+}
+
+.ios-webview .web-only {
+  display: none !important;
+}
+
+.ios-webview .ios-card {
+  border-radius: var(--radius-card);
+  background: var(--surface);
+  border: 1px solid var(--border);
+}
+
+.ios-webview .ios-section {
+  background: var(--background);
+}
+
+.ios-webview .ios-snap-list {
+  scroll-behavior: smooth;
+  scroll-snap-type: y proximity;
+}
+
+.ios-webview .ios-snap-card {
+  scroll-snap-align: start;
+  scroll-margin-top: 88px;
+}
+
+.orb-wrap {
+  animation: orb-breathe 7s ease-in-out infinite;
+}
+
+.orb-ring {
+  fill: none;
+  stroke: rgba(10, 132, 255, 0.7);
+  stroke-width: 2.2;
+}
+
+.orb-inner {
+  fill: rgba(10, 132, 255, 0.16);
+}
+
+.orb-glow {
+  animation: orb-glow 6.4s ease-in-out infinite;
+}
+
+.orb-spike-line {
+  stroke: rgba(10, 132, 255, 0.58);
+  stroke-width: 2;
+  stroke-linecap: round;
+}
+
+.orb-spike-node {
+  fill: rgba(10, 132, 255, 0.9);
+}
+
+.orb-spike {
+  transform-origin: 160px 160px;
+}
+
+.orb-spike-0 { animation: orb-rotate 7.6s linear infinite; }
+.orb-spike-1 { animation: orb-rotate 8.2s linear infinite reverse; }
+.orb-spike-2 { animation: orb-rotate 7.9s linear infinite; }
+.orb-spike-3 { animation: orb-rotate 8.4s linear infinite reverse; }
+.orb-spike-4 { animation: orb-rotate 8.1s linear infinite; }
+.orb-spike-5 { animation: orb-rotate 8.7s linear infinite reverse; }
+.orb-spike-6 { animation: orb-rotate 8.3s linear infinite; }
+.orb-spike-7 { animation: orb-rotate 7.8s linear infinite reverse; }
+.orb-spike-8 { animation: orb-rotate 8.6s linear infinite; }
+
+@keyframes orb-breathe {
+  0%, 100% { transform: scale(0.985); }
+  50% { transform: scale(1.015); }
+}
+
+@keyframes orb-glow {
+  0%, 100% { opacity: 0.72; }
+  50% { opacity: 1; }
+}
+
+@keyframes orb-rotate {
+  0% { transform: rotate(0deg); }
+  100% { transform: rotate(360deg); }
+}
+
+html.dark body.ios-webview,
+html.dark body.ios-webview main {
+  background: #000000 !important;
+  color: #f8fafc;
+}
+
+html.dark .ios-card {
+  background: #111827 !important;
+  border-color: #374151 !important;
+}
+
+html.dark body.ios-webview .bg-white,
+html.dark body.ios-webview .bg-gray-50,
+html.dark body.ios-webview .bg-gray-100 {
+  background-color: #111827 !important;
+}
+
+html.dark body.ios-webview .text-gray-900,
+html.dark body.ios-webview .text-gray-800,
+html.dark body.ios-webview .text-gray-700,
+html.dark body.ios-webview .text-gray-600 {
+  color: #e5e7eb !important;
 }

@@ -1,0 +1,173 @@
+/**
+ * Attachment Style Items (18-20 items)
+ * Original proxy items based on ECR-R and ECR-S conceptual frameworks
+ * Measures Attachment Anxiety and Attachment Avoidance
+ */
+
+import { AssessmentItem } from '@/lib/types/assessment';
+
+export const attachmentItems: AssessmentItem[] = [
+  // ATTACHMENT ANXIETY (10 items)
+  {
+    id: 'attach_anx_1',
+    text: 'I worry that my close relationships will end unexpectedly.',
+    construct: 'attachmentAnxiety',
+    reversed: false,
+    type: 'likert5',
+    module: 3,
+  },
+  {
+    id: 'attach_anx_2',
+    text: 'I need a lot of reassurance that I am loved.',
+    construct: 'attachmentAnxiety',
+    reversed: false,
+    type: 'likert5',
+    module: 3,
+  },
+  {
+    id: 'attach_anx_3',
+    text: 'I feel secure in my close relationships.',
+    construct: 'attachmentAnxiety',
+    reversed: true,
+    type: 'likert5',
+    module: 3,
+  },
+  {
+    id: 'attach_anx_4',
+    text: 'I fear that people I care about will abandon me.',
+    construct: 'attachmentAnxiety',
+    reversed: false,
+    type: 'likert5',
+    module: 3,
+  },
+  {
+    id: 'attach_anx_5',
+    text: 'When someone is late or cancels plans, I worry they are pulling away.',
+    construct: 'attachmentAnxiety',
+    reversed: false,
+    type: 'likert5',
+    module: 3,
+  },
+  {
+    id: 'attach_anx_6',
+    text: 'I rarely worry about rejection in my relationships.',
+    construct: 'attachmentAnxiety',
+    reversed: true,
+    type: 'likert5',
+    module: 3,
+  },
+  {
+    id: 'attach_anx_7',
+    text: 'I get anxious when I don\'t know how someone feels about me.',
+    construct: 'attachmentAnxiety',
+    reversed: false,
+    type: 'likert5',
+    module: 3,
+  },
+  {
+    id: 'attach_anx_8',
+    text: 'I often wonder if people really care about me as much as I care about them.',
+    construct: 'attachmentAnxiety',
+    reversed: false,
+    type: 'likert5',
+    module: 3,
+  },
+  {
+    id: 'attach_anx_9',
+    text: 'I feel comfortable with the level of closeness in my relationships.',
+    construct: 'attachmentAnxiety',
+    reversed: true,
+    type: 'likert5',
+    module: 3,
+  },
+  {
+    id: 'attach_anx_10',
+    text: 'My feelings get hurt easily by people I am close to.',
+    construct: 'attachmentAnxiety',
+    reversed: false,
+    type: 'likert5',
+    module: 3,
+  },
+
+  // ATTACHMENT AVOIDANCE (10 items)
+  {
+    id: 'attach_avoid_1',
+    text: 'I prefer not to depend on others.',
+    construct: 'attachmentAvoidance',
+    reversed: false,
+    type: 'likert5',
+    module: 3,
+  },
+  {
+    id: 'attach_avoid_2',
+    text: 'I feel comfortable opening up to people I am close to.',
+    construct: 'attachmentAvoidance',
+    reversed: true,
+    type: 'likert5',
+    module: 3,
+  },
+  {
+    id: 'attach_avoid_3',
+    text: 'I find it difficult to allow myself to rely on others.',
+    construct: 'attachmentAvoidance',
+    reversed: false,
+    type: 'likert5',
+    module: 3,
+  },
+  {
+    id: 'attach_avoid_4',
+    text: 'I am comfortable sharing my private thoughts and feelings with close others.',
+    construct: 'attachmentAvoidance',
+    reversed: true,
+    type: 'likert5',
+    module: 3,
+  },
+  {
+    id: 'attach_avoid_5',
+    text: 'I feel uncomfortable when relationships become too intimate.',
+    construct: 'attachmentAvoidance',
+    reversed: false,
+    type: 'likert5',
+    module: 3,
+  },
+  {
+    id: 'attach_avoid_6',
+    text: 'I enjoy when people get close to me emotionally.',
+    construct: 'attachmentAvoidance',
+    reversed: true,
+    type: 'likert5',
+    module: 3,
+  },
+  {
+    id: 'attach_avoid_7',
+    text: 'I keep my guard up even with people I trust.',
+    construct: 'attachmentAvoidance',
+    reversed: false,
+    type: 'likert5',
+    module: 3,
+  },
+  {
+    id: 'attach_avoid_8',
+    text: 'I find it easy to depend on others when I need to.',
+    construct: 'attachmentAvoidance',
+    reversed: true,
+    type: 'likert5',
+    module: 3,
+  },
+  {
+    id: 'attach_avoid_9',
+    text: 'I need a lot of personal space in my relationships.',
+    construct: 'attachmentAvoidance',
+    reversed: false,
+    type: 'likert5',
+    module: 3,
+  },
+  {
+    id: 'attach_avoid_10',
+    text: 'Emotional vulnerability comes naturally to me in close relationships.',
+    construct: 'attachmentAvoidance',
+    reversed: true,
+    type: 'likert5',
+    module: 3,
+  },
+];
