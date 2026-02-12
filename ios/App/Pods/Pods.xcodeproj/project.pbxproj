@@ -1,0 +1,1686 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 48;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		00CA1B72E433F2B7A88615C1D198C8EF /* CDVInvokedUrlCommand.m in Sources */ = {isa = PBXBuildFile; fileRef = 4F2136738DB68C4E5C45B03F221F4AC3 /* CDVInvokedUrlCommand.m */; };
+		0A8B8299B6E0EBDDDD0C643C46111955 /* Foundation.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 6CA66746F86BE55810CFE7AD03678EED /* Foundation.framework */; };
+		0AB4E89D6FC63845C9FDB851E5D52CC7 /* Capacitor-dummy.m in Sources */ = {isa = PBXBuildFile; fileRef = E1FC26790CD4F0683F3F5393A0D5CEDB /* Capacitor-dummy.m */; };
+		0CE39341E441E0854BC3DA0DEF2FB771 /* PreferencesPlugin.swift in Sources */ = {isa = PBXBuildFile; fileRef = 932178579FB7312D019D3CEE57CA24BE /* PreferencesPlugin.swift */; };
+		148484B94011D20A3216BC1BA9BD0BC1 /* CAPPluginCall.h in Headers */ = {isa = PBXBuildFile; fileRef = 07CAA3447ECD4C6E868EE85F70C06345 /* CAPPluginCall.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		16B251EB6A83FE604272BD30D4FAD574 /* CapacitorCookieManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5864D536DF20E1BA176B76ECFC72DEFE /* CapacitorCookieManager.swift */; };
+		17552EB72DC3ABD0374880B3A2223221 /* NotificationHandlerProtocol.swift in Sources */ = {isa = PBXBuildFile; fileRef = 77860A55F21838CE7B93D1AE555A16D5 /* NotificationHandlerProtocol.swift */; };
+		1AC45C34590FC6E0B9EC3BE900F369D4 /* KeyPath.swift in Sources */ = {isa = PBXBuildFile; fileRef = AB5DD3610034E6ECE890FFDE59BF8C65 /* KeyPath.swift */; };
+		1D4CBD44D69A9801115C1CD84E164664 /* CDVViewController.h in Headers */ = {isa = PBXBuildFile; fileRef = 2065AC46246406830ECD6F7BEA685AA8 /* CDVViewController.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		1EE36B55718C1EBF1A53123D2DA45E2C /* CAPPluginMethod.m in Sources */ = {isa = PBXBuildFile; fileRef = FDCFDC462C4136346D3F4D0B0314DE6B /* CAPPluginMethod.m */; };
+		24E19E97958193435F46ED33548D8122 /* JSExport.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9235C3CE4B1D502E01D57F89D06652EE /* JSExport.swift */; };
+		2AC0D298592E771EB03700A8902394C5 /* CAPInstanceConfiguration.m in Sources */ = {isa = PBXBuildFile; fileRef = B75A5CF9C71CE7F72BC1BC9B45A31FFF /* CAPInstanceConfiguration.m */; };
+		2E6527D1E094F3CCE8D3B28A4C690AA3 /* NotificationRouter.swift in Sources */ = {isa = PBXBuildFile; fileRef = 44DC4DA94D3265FF355EBCD164DB73A3 /* NotificationRouter.swift */; };
+		2EB71B801BDE33CDC85A6A337ED7F2E4 /* WebViewAssetHandler.swift in Sources */ = {isa = PBXBuildFile; fileRef = F4584508A66CAF051B1608DB36F3B427 /* WebViewAssetHandler.swift */; };
+		2F8F5054959695F1897E0F1E0D15653B /* CDVPlugin.m in Sources */ = {isa = PBXBuildFile; fileRef = 62F4F09EF93C5D9531D701E2B4BAD111 /* CDVPlugin.m */; };
+		2FDE239BAD804068EE671142A08D9697 /* WebView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F790A23B8FDD81B65ED4A7987EB023F6 /* WebView.swift */; };
+		327E984A491A3E3EB52493C8DB81100A /* CapacitorBridge.swift in Sources */ = {isa = PBXBuildFile; fileRef = ED20D2BAB19AD1AD87D0E35E9144099C /* CapacitorBridge.swift */; };
+		34128BBC31EDA95AB92B367C296DB3B9 /* CDVURLProtocol.m in Sources */ = {isa = PBXBuildFile; fileRef = 114F1998A4C24F52B9D89EB8D4DB65CC /* CDVURLProtocol.m */; };
+		34B652A5E22A015C3B71EDE26FCD1DB6 /* CAPBridgeViewController+CDVScreenOrientationDelegate.m in Sources */ = {isa = PBXBuildFile; fileRef = 2CB9FF214A826B794587EC9F988D7846 /* CAPBridgeViewController+CDVScreenOrientationDelegate.m */; };
+		3A1A375750D364BDDAE1E2AB8CD787EF /* Foundation.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 6CA66746F86BE55810CFE7AD03678EED /* Foundation.framework */; };
+		3AD12CA3257D333D693EF402B0D37050 /* CAPBridgedJSTypes.h in Headers */ = {isa = PBXBuildFile; fileRef = 7410D92F93B492372A3F2332D1C20E9B /* CAPBridgedJSTypes.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		3C701DB1C93818262BD5735C19490A18 /* CAPLog.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA37998ECD1A0DC845B7EA264AF80484 /* CAPLog.swift */; };
+		3D07EE58E206CB93FBF42B2CD91212DF /* CDVCommandDelegateImpl.m in Sources */ = {isa = PBXBuildFile; fileRef = 72396CFBF3B4DCA431AF861A27FCB1C4 /* CDVCommandDelegateImpl.m */; };
+		3E2DF32241CE6B8279E56D0E4A726B41 /* CapacitorClipboard-umbrella.h in Headers */ = {isa = PBXBuildFile; fileRef = 26AF7C17107AE0B2008518E78F418FC9 /* CapacitorClipboard-umbrella.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		3F371B462FFFE2105841998EB0720DA9 /* KeyValueStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = B927A270D53862E169972E0B55B37990 /* KeyValueStore.swift */; };
+		3F7C903C69336C945CC3B4EA6B5A7169 /* Foundation.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 6CA66746F86BE55810CFE7AD03678EED /* Foundation.framework */; };
+		4080075C254CCE539D5F71F30CDEBFF1 /* CapacitorCordova-dummy.m in Sources */ = {isa = PBXBuildFile; fileRef = 064A080FFEADE776207066D9CBA453AE /* CapacitorCordova-dummy.m */; };
+		408866E7D0FB345E8133D47C07FEDDCB /* CAPInstanceConfiguration.swift in Sources */ = {isa = PBXBuildFile; fileRef = 535C68E2C7C3E3530872561737128F81 /* CAPInstanceConfiguration.swift */; };
+		455CD8F7855CC7A4FF370977AF09419F /* Foundation.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 6CA66746F86BE55810CFE7AD03678EED /* Foundation.framework */; };
+		468703995825BBDEFBAC1FCA87A5B646 /* PluginCallResult.swift in Sources */ = {isa = PBXBuildFile; fileRef = DFD211E0599F13FACC03101E77DB2491 /* PluginCallResult.swift */; };
+		46B3D119F87884A5EBF7EA61F905EDD9 /* CDVWebViewProcessPoolFactory.m in Sources */ = {isa = PBXBuildFile; fileRef = 83E05144279BE9640EE638484DCD293F /* CDVWebViewProcessPoolFactory.m */; };
+		47F8EB4070D5CD8CFA4D6A92D5546070 /* HttpRequestHandler.swift in Sources */ = {isa = PBXBuildFile; fileRef = E919E6816FFEFD920CFAD337B67293CB /* HttpRequestHandler.swift */; };
+		483E174875207168F30BB81200631BCA /* CDVPluginResult.m in Sources */ = {isa = PBXBuildFile; fileRef = 3593A8F69DE7BC465D1C167AA0611F5C /* CDVPluginResult.m */; };
+		4AC0806A2014559389ED0D5F5864898F /* CAPBridgeViewController+CDVScreenOrientationDelegate.h in Headers */ = {isa = PBXBuildFile; fileRef = D6BFFB1655E04725DFCDF6118225FEAA /* CAPBridgeViewController+CDVScreenOrientationDelegate.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		50863686AB6B6196890A09AAE726E658 /* AppUUID.swift in Sources */ = {isa = PBXBuildFile; fileRef = 201D72D81CA289BFCA0DD68A7C71D013 /* AppUUID.swift */; };
+		541F2D0F7419B0A82DBD9DC1F2FB7E27 /* WebViewDelegationHandler.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2FBC5C445A2814BF8FA2F742BDA0028D /* WebViewDelegationHandler.swift */; };
+		542EBF45393C3D3DB5FAFBAB5D9F2777 /* CAPInstanceDescriptor.m in Sources */ = {isa = PBXBuildFile; fileRef = EF0D82BD2DE5096D6A9EF18DD88CC9B1 /* CAPInstanceDescriptor.m */; };
+		54BF16AD8E7D3C7209CC1015154B8938 /* CDVViewController.m in Sources */ = {isa = PBXBuildFile; fileRef = 01C1A73A0CCABA25A8F4749AEB9EB8B7 /* CDVViewController.m */; };
+		558796F96D9D168F61755ACF79C778D9 /* CDVURLProtocol.h in Headers */ = {isa = PBXBuildFile; fileRef = 0AE72948396CDD6F1A66634AA995EB2E /* CDVURLProtocol.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		55EFE2AD906557A4B67F8121371C3A73 /* CAPInstanceDescriptor.h in Headers */ = {isa = PBXBuildFile; fileRef = E0B34FE23E85B750898A4612A061C0CE /* CAPInstanceDescriptor.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		5ADD5C55722C524CAC9AEC68ECF27218 /* CAPInstanceDescriptor.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1691791E6FB43D261A13D165DA6E1445 /* CAPInstanceDescriptor.swift */; };
+		5B22A68CBF9F922E8DC99E96DD5EBF9A /* JSValueDecoder.swift in Sources */ = {isa = PBXBuildFile; fileRef = 34F6D52B3F1B7967163E49564C7F86ED /* JSValueDecoder.swift */; };
+		5F4219EE95D33468A93E5A875875F2D3 /* CapacitorCookies.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA8B0152013CC20099C9CAEDB4E87445 /* CapacitorCookies.swift */; };
+		683C6680A2A56EE28555C02D57F86874 /* CAPFile.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5C55961797502E01865C6A6A503AD446 /* CAPFile.swift */; };
+		686D65EA1BB767F9BBA439522226295F /* CDVConfigParser.m in Sources */ = {isa = PBXBuildFile; fileRef = 1FDA211D2BE32329D5A3CB01EBEF7746 /* CDVConfigParser.m */; };
+		69C9031198272FABD5CD1AFBD929707E /* Router.swift in Sources */ = {isa = PBXBuildFile; fileRef = 77305A88DE5D66C4FC86D87D2F95C79A /* Router.swift */; };
+		6FBB322EFDC24D0A7B610E98E4BF1558 /* Pods-App-umbrella.h in Headers */ = {isa = PBXBuildFile; fileRef = 8E75B29AE1472628C750F928572B5885 /* Pods-App-umbrella.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		700649BE83ABDF695E9F2848CA81BC7F /* CAPPluginCall.swift in Sources */ = {isa = PBXBuildFile; fileRef = ECCDFF79A95573BB1490C91C97DBFD1D /* CAPPluginCall.swift */; };
+		715D1FE19485A4C65602B96AECC5DBC8 /* CAPBridgedPlugin+getMethod.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8BB68FBE661B2631D0EC8E8EBD3299E5 /* CAPBridgedPlugin+getMethod.swift */; };
+		77461120BA1152F42209C37867BCAD4B /* CAPApplicationDelegateProxy.swift in Sources */ = {isa = PBXBuildFile; fileRef = 85AB980F69147042DD5189E85BFA71C3 /* CAPApplicationDelegateProxy.swift */; };
+		77F910973D77CA3D09E77EBE7EF865F6 /* Clipboard.swift in Sources */ = {isa = PBXBuildFile; fileRef = F678F834B812128F97F93E8027AA2CEC /* Clipboard.swift */; };
+		7AA91E8502C6B20AA53707E2C588976E /* CAPPluginMethod.h in Headers */ = {isa = PBXBuildFile; fileRef = 5E2A8E3EB951462572CB3696B3B2B342 /* CAPPluginMethod.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		810D5D66AA538B091B3DC3ABCA1E07C7 /* CAPPlugin.m in Sources */ = {isa = PBXBuildFile; fileRef = AF952A302812D241DF1EFD4D4D947DB1 /* CAPPlugin.m */; };
+		8226C4F3CD5FAF7FB0F61636A23542E1 /* Pods-App-dummy.m in Sources */ = {isa = PBXBuildFile; fileRef = 6D748E1EB3CD22A59197E91481E3FBE9 /* Pods-App-dummy.m */; };
+		83BFDB369C429DF19FD4E16BB6671B2F /* CDVCommandDelegate.h in Headers */ = {isa = PBXBuildFile; fileRef = 2859FDC02D9A8810F88531ADD85CAE3C /* CDVCommandDelegate.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		83DBA2E1D823800BEAC9780B21BE5E64 /* CAPBridgeViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = ABF799D0213AD21A45D069D04FA370AB /* CAPBridgeViewController.swift */; };
+		84FF86A44524CBEDEED8704B859FCAB8 /* CDVAvailability.h in Headers */ = {isa = PBXBuildFile; fileRef = 69418BAD1B0B39D705E56F294FDC4C21 /* CDVAvailability.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		873564855CE0810278F57838992BCC99 /* CDVPlugin+Resources.m in Sources */ = {isa = PBXBuildFile; fileRef = 965F09ABBD9FD749D1A2C3A3D8B88AC3 /* CDVPlugin+Resources.m */; };
+		878C3E7FD3E6650EC65510F2E6BC37C1 /* CapacitorPreferences-dummy.m in Sources */ = {isa = PBXBuildFile; fileRef = B4BF9B6B5666C1A6F27761F17A87763D /* CapacitorPreferences-dummy.m */; };
+		8DE10B99512182473CA2304F2070822E /* Array+Capacitor.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0D6CD5B554A1E6538977572EAD6E74F6 /* Array+Capacitor.swift */; };
+		8E78E76A6A66B3387192307F646A6A16 /* JSTypes.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2F4642EE808474C8F65118F0EEEDB8E8 /* JSTypes.swift */; };
+		90318894AD2A599074505DBF1C581975 /* CapacitorClipboard-dummy.m in Sources */ = {isa = PBXBuildFile; fileRef = E03E53874125A8F9A84817F1A79C2BD9 /* CapacitorClipboard-dummy.m */; };
+		926BF4474C23361F1CBB6972C18294C7 /* Capacitor.h in Headers */ = {isa = PBXBuildFile; fileRef = 2A7252FE8E5D2673C3911A3D1408F085 /* Capacitor.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		943E3E12EB34CE48077210E4384420B6 /* CDVPlugin.h in Headers */ = {isa = PBXBuildFile; fileRef = 81CFF5B70DB0101D5AA0FDAF66FE0F9E /* CDVPlugin.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		9BB717DC2E8659AAC25BEAF4E17482BC /* Data+Capacitor.swift in Sources */ = {isa = PBXBuildFile; fileRef = D5D21FA1831FB662C8381A2C3EF743F2 /* Data+Capacitor.swift */; };
+		9C1F9C1B8E5BA5A84502172BCFE12B5E /* native-bridge.js in Resources */ = {isa = PBXBuildFile; fileRef = 5D9D3A68571933E599A6FF685B5D4AEB /* native-bridge.js */; };
+		9ED3D0DC7421BC5CA88BEB73E0ADA46F /* CDVScreenOrientationDelegate.h in Headers */ = {isa = PBXBuildFile; fileRef = 8D71A6A1D11AB62FE88FF76A2DB059AA /* CDVScreenOrientationDelegate.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		A12D4A6A84C0E8ADDB7DF24DE5FA53DE /* CDVPlugin+Resources.h in Headers */ = {isa = PBXBuildFile; fileRef = 3772D6FC171B37A617B1B091BFC12CBB /* CDVPlugin+Resources.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		A373CE3D19CA0F8BD26A00C5CE7664D5 /* CDVCommandDelegateImpl.h in Headers */ = {isa = PBXBuildFile; fileRef = E241E3325ED8300850179EA5D18DC7FE /* CDVCommandDelegateImpl.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		A66AD5832160E4E37F09ABA555C4CDFE /* PluginConfig.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6E3A753B69FA5ED4CFF927DAEA817960 /* PluginConfig.swift */; };
+		ABB93E1C40A0C9FFE0F450CA6C094C4C /* AppDelegate.h in Headers */ = {isa = PBXBuildFile; fileRef = BBFA86477967CC6203A2EB034D6F2723 /* AppDelegate.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		ACE0BA25A03A0875BB0F05AE481AC770 /* CAPBridgedJSTypes.m in Sources */ = {isa = PBXBuildFile; fileRef = 455958C0A1E28D339C9156B4A35DB166 /* CAPBridgedJSTypes.m */; };
+		AD81875AB5D65483485F088FBAA9960E /* CDVPluginManager.h in Headers */ = {isa = PBXBuildFile; fileRef = C1DA920B2CB595F77846C69EB048C5C3 /* CDVPluginManager.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		ADABD8335A56B0DA5FE4F1466CAC772F /* Console.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4D43333B58587FC7DF63F2814EBF632A /* Console.swift */; };
+		AEEE16EE805559CB6AD1CA8F58571455 /* CDVWebViewProcessPoolFactory.h in Headers */ = {isa = PBXBuildFile; fileRef = 3D81DB0E1D0DE5B1CDDE5D9AFD406010 /* CDVWebViewProcessPoolFactory.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		B0BBFAAC498164D70747D60D7D13F21F /* PrivacyInfo.xcprivacy in Resources */ = {isa = PBXBuildFile; fileRef = 178A577F920F540C9FAEC18D2556903A /* PrivacyInfo.xcprivacy */; };
+		B17259B09095860C4065B0006F10CAF6 /* CDV.h in Headers */ = {isa = PBXBuildFile; fileRef = 580D83B6E09E019977F52EFED40294C4 /* CDV.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		B256702A4847FA46B7AC6C067CF1F73D /* CAPNotifications.swift in Sources */ = {isa = PBXBuildFile; fileRef = B337EFCBD150B2AA52B7E4CE499F65AC /* CAPNotifications.swift */; };
+		B2E9029E480D0080EC6E60289094AB72 /* PrivacyInfo.xcprivacy in Resources */ = {isa = PBXBuildFile; fileRef = 42C815E8B5D15D1DC4B73E748BCABD94 /* PrivacyInfo.xcprivacy */; };
+		B633AB74BE746F111FFC07AD762C79AF /* AppDelegate.m in Sources */ = {isa = PBXBuildFile; fileRef = B3D583DBA76348A7AFCD4D4012A5287A /* AppDelegate.m */; };
+		B7FA5F27E9AF635ED09CFB343AE2E862 /* JS.swift in Sources */ = {isa = PBXBuildFile; fileRef = 712644423B4DC346F297393E80890D90 /* JS.swift */; };
+		BB87CDD8BC95A41CC36A5F310531447D /* CAPPlugin.h in Headers */ = {isa = PBXBuildFile; fileRef = 01E0B7B8C1CFB96588340D49184D53AA /* CAPPlugin.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		BC1514EB01AEB374BE5A948C784421EB /* CAPBridgeDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = A978444B4A152F436606618B62BC9B9D /* CAPBridgeDelegate.swift */; };
+		BC46049EBE1D995F59FFCE39BD4EF32F /* DocLinks.swift in Sources */ = {isa = PBXBuildFile; fileRef = A17BF3B6E7425F5A9C4B7309A0119335 /* DocLinks.swift */; };
+		BCC940A903FF43C7A94FCA37C7AB95CA /* CAPBridge.swift in Sources */ = {isa = PBXBuildFile; fileRef = 265EA970B736FE759A87A5D0FCE34CD8 /* CAPBridge.swift */; };
+		C7F547C3B92726CCA9E83707A7D42DFE /* CAPInstancePlugin.swift in Sources */ = {isa = PBXBuildFile; fileRef = F1D39E0447F8FF7CAA206734F4BB8039 /* CAPInstancePlugin.swift */; };
+		C871DDF22E045F060AF68E5ECDFC915D /* CapacitorHttp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 47DBE427B36CD1C0FB0399BE415F9D60 /* CapacitorHttp.swift */; };
+		CFD73DDF6ECC44D5319C1C3220DDE419 /* CAPInstanceConfiguration.h in Headers */ = {isa = PBXBuildFile; fileRef = 09DE01B9A64C55BA31E69083FAB917F4 /* CAPInstanceConfiguration.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		D2BDFF02BF24A2FCB42C74E47E0B4614 /* NSDictionary+CordovaPreferences.m in Sources */ = {isa = PBXBuildFile; fileRef = 75CC559D72A2486B479B7081C019E922 /* NSDictionary+CordovaPreferences.m */; };
+		D3340E401E1271AC032C8ADCA9D10F21 /* CAPPluginCall.m in Sources */ = {isa = PBXBuildFile; fileRef = 520EF9105AE4352AEE3B4EB2CCE6EB14 /* CAPPluginCall.m */; };
+		D45C7D4C8EF2B54341E2DF2D49240672 /* WKWebView+Capacitor.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9451F29D325B332875F25F1DBF8E5CB6 /* WKWebView+Capacitor.swift */; };
+		D6CD38508B1A1BA95FE5DDD0D475C48F /* CAPBridgedPlugin.h in Headers */ = {isa = PBXBuildFile; fileRef = 6C72FCF7CF7E1A27334D4DC12A408A7B /* CAPBridgedPlugin.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		D9A8B697544BC108ED382C33B77592D5 /* CAPBridgeProtocol.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9219A701557413889144BF0D8CDA0C31 /* CAPBridgeProtocol.swift */; };
+		DA91FC97ED24B2776293D8DFFA49F4B9 /* WKWebView+Capacitor.m in Sources */ = {isa = PBXBuildFile; fileRef = 81C02EFD922F2799FBBD2AFAC881CB69 /* WKWebView+Capacitor.m */; };
+		DB14CD314346A33C41A49BD891BB5B05 /* Foundation.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 6CA66746F86BE55810CFE7AD03678EED /* Foundation.framework */; };
+		DD4F973DE25F4E8363965DB76D1DA4FF /* CDVInvokedUrlCommand.h in Headers */ = {isa = PBXBuildFile; fileRef = 115C9E9159A2469E2E4E2EB7E11C6CD1 /* CDVInvokedUrlCommand.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		DDE5C5238B823838C00C8AE5014E0854 /* CAPPlugin+LoadInstance.swift in Sources */ = {isa = PBXBuildFile; fileRef = DA4836F223F64717F3298160A81301FC /* CAPPlugin+LoadInstance.swift */; };
+		DE336C5F73DDC1D3E70551AF0A700EA3 /* CapacitorPreferences-umbrella.h in Headers */ = {isa = PBXBuildFile; fileRef = 63A229B94810C32E31A0B3DC1125F9D5 /* CapacitorPreferences-umbrella.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		E52A9224FF68584D030B71E88E8DA9B1 /* CDVConfigParser.h in Headers */ = {isa = PBXBuildFile; fileRef = 5D3A4F83E74625EDEBED8B8E98E06BD5 /* CDVConfigParser.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		E69C605505FC7EFDCCDBD7465FBA55D8 /* UIColor.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2CC4E735563B2FE0E36DAFBC7BB5FC93 /* UIColor.swift */; };
+		E6CAA30B7966C2AB61D0D79B3E6CF3A0 /* WebKit.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = EDB8C9ACBBD85B912C1048908BCC00F8 /* WebKit.framework */; };
+		E80E5E219B1E84A1D1DB639010511436 /* UIStatusBarManager+CAPHandleTapAction.m in Sources */ = {isa = PBXBuildFile; fileRef = 9403D500D4174CEA1FB04FE1121144FD /* UIStatusBarManager+CAPHandleTapAction.m */; };
+		EAC1B9436A79CE4397F01B47E950CADD /* CapacitorCordova.h in Headers */ = {isa = PBXBuildFile; fileRef = D7BB340938B7A732617D8EC6D620E120 /* CapacitorCordova.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		EDC65050B66992CDC43D1DF3BD73F505 /* NSDictionary+CordovaPreferences.h in Headers */ = {isa = PBXBuildFile; fileRef = B9FB30C98C84E961443CD0BFBD95C213 /* NSDictionary+CordovaPreferences.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		EF1F527CAFD1E0D5DD05ADE1F6E16F5E /* CAPPluginMethod.swift in Sources */ = {isa = PBXBuildFile; fileRef = B6A997360DBFB5CC74DFB85EBA83641B /* CAPPluginMethod.swift */; };
+		F08397D46389032F640AB14A5D602EC6 /* CDVPluginManager.m in Sources */ = {isa = PBXBuildFile; fileRef = 834D21C0E4F9FF8DDDC23588444B154F /* CDVPluginManager.m */; };
+		F0F9408135524746C452B8B286D2317F /* Preferences.swift in Sources */ = {isa = PBXBuildFile; fileRef = A9E1ADD8D3F79B20771CF4B07B5C2809 /* Preferences.swift */; };
+		F4FD1BFBAE6C67711CBB272ABB9B0E9A /* CDVPluginResult.h in Headers */ = {isa = PBXBuildFile; fileRef = 1D6B7E043C3330415CE72AD5D5F66BA4 /* CDVPluginResult.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		F7BC30D3450EF21565050F7DC51957CF /* CapacitorExtension.swift in Sources */ = {isa = PBXBuildFile; fileRef = 40C747ED077FC09ECA9392E5DA5E0CAE /* CapacitorExtension.swift */; };
+		F8F780DD6B3565E5BABC5269110C5415 /* ClipboardPlugin.swift in Sources */ = {isa = PBXBuildFile; fileRef = D92D2A6ABA6538E49F9E673E072FBCD0 /* ClipboardPlugin.swift */; };
+		FCEC14DCD7DDD03F45CB5AA201B0DC0A /* CapacitorUrlRequest.swift in Sources */ = {isa = PBXBuildFile; fileRef = D96729B541E8D880820D38686E711191 /* CapacitorUrlRequest.swift */; };
+		FD136119D9DAA016C9138D73E987E584 /* JSValueEncoder.swift in Sources */ = {isa = PBXBuildFile; fileRef = 639C579EBC8DB5A51C823730EA9BDA98 /* JSValueEncoder.swift */; };
+		FD63615F21C98C0D22E8CB5CBD47284D /* TmpViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2328582C14B64B367D816031AAA8D8EE /* TmpViewController.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		03E726713BD38CCAB51A3C6E98BA7701 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = BFDFE7DC352907FC980B868725387E98 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 0ECF3D6BFCC08377AE23B027EE1D4371;
+			remoteInfo = Capacitor;
+		};
+		16F1265F09B5D2EA3A113F03528FD619 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = BFDFE7DC352907FC980B868725387E98 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 400AE44335852A2D8D746557E21E8EB0;
+			remoteInfo = CapacitorCordova;
+		};
+		477BD3413B43BEEA648A1296C5297A46 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = BFDFE7DC352907FC980B868725387E98 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 0ECF3D6BFCC08377AE23B027EE1D4371;
+			remoteInfo = Capacitor;
+		};
+		581ED0C9F072E7F82F81B83A0965D765 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = BFDFE7DC352907FC980B868725387E98 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = C94EF57F1C34467695D7894D68302781;
+			remoteInfo = CapacitorClipboard;
+		};
+		62B270498893CE5A11E3A41109BD37AC /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = BFDFE7DC352907FC980B868725387E98 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 0ECF3D6BFCC08377AE23B027EE1D4371;
+			remoteInfo = Capacitor;
+		};
+		83585B24F277AC5CD80F8EC3306C8E05 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = BFDFE7DC352907FC980B868725387E98 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 400AE44335852A2D8D746557E21E8EB0;
+			remoteInfo = CapacitorCordova;
+		};
+		F2E97C053FF774CCA53B7B872A8A8D92 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = BFDFE7DC352907FC980B868725387E98 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 2CB7081DCC537BEAD8AEDFD2CAB5112E;
+			remoteInfo = CapacitorPreferences;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		01C1A73A0CCABA25A8F4749AEB9EB8B7 /* CDVViewController.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; path = CDVViewController.m; sourceTree = "<group>"; };
+		01E0B7B8C1CFB96588340D49184D53AA /* CAPPlugin.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = CAPPlugin.h; path = Capacitor/Capacitor/CAPPlugin.h; sourceTree = "<group>"; };
+		064A080FFEADE776207066D9CBA453AE /* CapacitorCordova-dummy.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; path = "CapacitorCordova-dummy.m"; sourceTree = "<group>"; };
+		079402C2CC30054543580DFF37A73B92 /* Capacitor.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = Capacitor.debug.xcconfig; sourceTree = "<group>"; };
+		07CAA3447ECD4C6E868EE85F70C06345 /* CAPPluginCall.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = CAPPluginCall.h; path = Capacitor/Capacitor/CAPPluginCall.h; sourceTree = "<group>"; };
+		09209143938B2386BB3906033655559D /* Pods-App.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = "Pods-App.debug.xcconfig"; sourceTree = "<group>"; };
+		09DE01B9A64C55BA31E69083FAB917F4 /* CAPInstanceConfiguration.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = CAPInstanceConfiguration.h; path = Capacitor/Capacitor/CAPInstanceConfiguration.h; sourceTree = "<group>"; };
+		0AE72948396CDD6F1A66634AA995EB2E /* CDVURLProtocol.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; path = CDVURLProtocol.h; sourceTree = "<group>"; };
+		0D6CD5B554A1E6538977572EAD6E74F6 /* Array+Capacitor.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = "Array+Capacitor.swift"; path = "Capacitor/Capacitor/Array+Capacitor.swift"; sourceTree = "<group>"; };
+		0EAA8159E8EB12310A7A7A1DAAF76BD9 /* LICENSE */ = {isa = PBXFileReference; includeInIndex = 1; path = LICENSE; sourceTree = "<group>"; };
+		114F1998A4C24F52B9D89EB8D4DB65CC /* CDVURLProtocol.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; path = CDVURLProtocol.m; sourceTree = "<group>"; };
+		115C9E9159A2469E2E4E2EB7E11C6CD1 /* CDVInvokedUrlCommand.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; path = CDVInvokedUrlCommand.h; sourceTree = "<group>"; };
+		151D424EB7D131006A7D2C3D2D46805A /* CapacitorPreferences.podspec */ = {isa = PBXFileReference; explicitFileType = text.script.ruby; includeInIndex = 1; indentWidth = 2; lastKnownFileType = text; path = CapacitorPreferences.podspec; sourceTree = "<group>"; tabWidth = 2; xcLanguageSpecificationIdentifier = xcode.lang.ruby; };
+		1691791E6FB43D261A13D165DA6E1445 /* CAPInstanceDescriptor.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = CAPInstanceDescriptor.swift; path = Capacitor/Capacitor/CAPInstanceDescriptor.swift; sourceTree = "<group>"; };
+		178A577F920F540C9FAEC18D2556903A /* PrivacyInfo.xcprivacy */ = {isa = PBXFileReference; includeInIndex = 1; name = PrivacyInfo.xcprivacy; path = CapacitorCordova/CapacitorCordova/PrivacyInfo.xcprivacy; sourceTree = "<group>"; };
+		1ABFDA3391AEBA42EFB0FEBF824A6E34 /* CapacitorCordova */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; name = CapacitorCordova; path = Cordova.framework; sourceTree = BUILT_PRODUCTS_DIR; };
+		1B3926F29A845016DC1BA2C2FB69BFB8 /* Capacitor.podspec */ = {isa = PBXFileReference; explicitFileType = text.script.ruby; includeInIndex = 1; indentWidth = 2; lastKnownFileType = text; path = Capacitor.podspec; sourceTree = "<group>"; tabWidth = 2; xcLanguageSpecificationIdentifier = xcode.lang.ruby; };
+		1D6B7E043C3330415CE72AD5D5F66BA4 /* CDVPluginResult.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; path = CDVPluginResult.h; sourceTree = "<group>"; };
+		1FDA211D2BE32329D5A3CB01EBEF7746 /* CDVConfigParser.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; path = CDVConfigParser.m; sourceTree = "<group>"; };
+		201D72D81CA289BFCA0DD68A7C71D013 /* AppUUID.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = AppUUID.swift; path = Capacitor/Capacitor/AppUUID.swift; sourceTree = "<group>"; };
+		2065AC46246406830ECD6F7BEA685AA8 /* CDVViewController.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; path = CDVViewController.h; sourceTree = "<group>"; };
+		2328582C14B64B367D816031AAA8D8EE /* TmpViewController.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = TmpViewController.swift; path = Capacitor/Capacitor/TmpViewController.swift; sourceTree = "<group>"; };
+		265EA970B736FE759A87A5D0FCE34CD8 /* CAPBridge.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = CAPBridge.swift; path = Capacitor/Capacitor/CAPBridge.swift; sourceTree = "<group>"; };
+		26AF7C17107AE0B2008518E78F418FC9 /* CapacitorClipboard-umbrella.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; path = "CapacitorClipboard-umbrella.h"; sourceTree = "<group>"; };
+		26F254745EA0CA76A18F34D10A7108D0 /* LICENSE */ = {isa = PBXFileReference; includeInIndex = 1; path = LICENSE; sourceTree = "<group>"; };
+		2859FDC02D9A8810F88531ADD85CAE3C /* CDVCommandDelegate.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; path = CDVCommandDelegate.h; sourceTree = "<group>"; };
+		2A603FF07020EAC276BBFA9A74AEE8A3 /* CapacitorClipboard.modulemap */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.module; path = CapacitorClipboard.modulemap; sourceTree = "<group>"; };
+		2A7252FE8E5D2673C3911A3D1408F085 /* Capacitor.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = Capacitor.h; path = Capacitor/Capacitor/Capacitor.h; sourceTree = "<group>"; };
+		2CB9FF214A826B794587EC9F988D7846 /* CAPBridgeViewController+CDVScreenOrientationDelegate.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = "CAPBridgeViewController+CDVScreenOrientationDelegate.m"; path = "Capacitor/Capacitor/CAPBridgeViewController+CDVScreenOrientationDelegate.m"; sourceTree = "<group>"; };
+		2CC4E735563B2FE0E36DAFBC7BB5FC93 /* UIColor.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = UIColor.swift; path = Capacitor/Capacitor/UIColor.swift; sourceTree = "<group>"; };
+		2D511F889BE7C97ABBB62A68AC3CEE66 /* CapacitorClipboard.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = CapacitorClipboard.release.xcconfig; sourceTree = "<group>"; };
+		2F4642EE808474C8F65118F0EEEDB8E8 /* JSTypes.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = JSTypes.swift; path = Capacitor/Capacitor/JSTypes.swift; sourceTree = "<group>"; };
+		2FBC5C445A2814BF8FA2F742BDA0028D /* WebViewDelegationHandler.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = WebViewDelegationHandler.swift; path = Capacitor/Capacitor/WebViewDelegationHandler.swift; sourceTree = "<group>"; };
+		34F6D52B3F1B7967163E49564C7F86ED /* JSValueDecoder.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = JSValueDecoder.swift; sourceTree = "<group>"; };
+		3593A8F69DE7BC465D1C167AA0611F5C /* CDVPluginResult.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; path = CDVPluginResult.m; sourceTree = "<group>"; };
+		3772D6FC171B37A617B1B091BFC12CBB /* CDVPlugin+Resources.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; path = "CDVPlugin+Resources.h"; sourceTree = "<group>"; };
+		39984BE0F8A72261514B39A00FCDF3A5 /* Capacitor-Info.plist */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.xml; path = "Capacitor-Info.plist"; sourceTree = "<group>"; };
+		3D81DB0E1D0DE5B1CDDE5D9AFD406010 /* CDVWebViewProcessPoolFactory.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; path = CDVWebViewProcessPoolFactory.h; sourceTree = "<group>"; };
+		3DACEBA8D9FF185120299BBB519CA59B /* CapacitorPreferences */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; name = CapacitorPreferences; path = CapacitorPreferences.framework; sourceTree = BUILT_PRODUCTS_DIR; };
+		3F1D13F01B02E6D2B63B02068FC75D65 /* CapacitorClipboard.podspec */ = {isa = PBXFileReference; explicitFileType = text.script.ruby; includeInIndex = 1; indentWidth = 2; lastKnownFileType = text; path = CapacitorClipboard.podspec; sourceTree = "<group>"; tabWidth = 2; xcLanguageSpecificationIdentifier = xcode.lang.ruby; };
+		40C747ED077FC09ECA9392E5DA5E0CAE /* CapacitorExtension.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = CapacitorExtension.swift; path = Capacitor/Capacitor/CapacitorExtension.swift; sourceTree = "<group>"; };
+		420396BA5F4597C613F4D429E36016F3 /* CapacitorPreferences.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = CapacitorPreferences.debug.xcconfig; sourceTree = "<group>"; };
+		42C815E8B5D15D1DC4B73E748BCABD94 /* PrivacyInfo.xcprivacy */ = {isa = PBXFileReference; includeInIndex = 1; name = PrivacyInfo.xcprivacy; path = Capacitor/Capacitor/PrivacyInfo.xcprivacy; sourceTree = "<group>"; };
+		44D6062E8C618EC2B8F1D7229E8AD501 /* Capacitor */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; name = Capacitor; path = Capacitor.framework; sourceTree = BUILT_PRODUCTS_DIR; };
+		44DC4DA94D3265FF355EBCD164DB73A3 /* NotificationRouter.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = NotificationRouter.swift; path = Capacitor/Capacitor/NotificationRouter.swift; sourceTree = "<group>"; };
+		44DF12512E69718ABB425599B048D758 /* CapacitorCordova.modulemap */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.module; name = CapacitorCordova.modulemap; path = CapacitorCordova/CapacitorCordova/CapacitorCordova.modulemap; sourceTree = "<group>"; };
+		455958C0A1E28D339C9156B4A35DB166 /* CAPBridgedJSTypes.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = CAPBridgedJSTypes.m; path = Capacitor/Capacitor/CAPBridgedJSTypes.m; sourceTree = "<group>"; };
+		47DBE427B36CD1C0FB0399BE415F9D60 /* CapacitorHttp.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = CapacitorHttp.swift; sourceTree = "<group>"; };
+		4D43333B58587FC7DF63F2814EBF632A /* Console.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = Console.swift; sourceTree = "<group>"; };
+		4F2136738DB68C4E5C45B03F221F4AC3 /* CDVInvokedUrlCommand.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; path = CDVInvokedUrlCommand.m; sourceTree = "<group>"; };
+		520EF9105AE4352AEE3B4EB2CCE6EB14 /* CAPPluginCall.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = CAPPluginCall.m; path = Capacitor/Capacitor/CAPPluginCall.m; sourceTree = "<group>"; };
+		535C68E2C7C3E3530872561737128F81 /* CAPInstanceConfiguration.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = CAPInstanceConfiguration.swift; path = Capacitor/Capacitor/CAPInstanceConfiguration.swift; sourceTree = "<group>"; };
+		580D83B6E09E019977F52EFED40294C4 /* CDV.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; path = CDV.h; sourceTree = "<group>"; };
+		5864D536DF20E1BA176B76ECFC72DEFE /* CapacitorCookieManager.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = CapacitorCookieManager.swift; sourceTree = "<group>"; };
+		5BEF4602752E47C46E8C10FB8B4B57F2 /* Pods-App */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; name = "Pods-App"; path = Pods_App.framework; sourceTree = BUILT_PRODUCTS_DIR; };
+		5C55961797502E01865C6A6A503AD446 /* CAPFile.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = CAPFile.swift; path = Capacitor/Capacitor/CAPFile.swift; sourceTree = "<group>"; };
+		5C92BB06CFF0C7F500E0DEADE4CC9C0F /* CapacitorClipboard */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; name = CapacitorClipboard; path = CapacitorClipboard.framework; sourceTree = BUILT_PRODUCTS_DIR; };
+		5D3A4F83E74625EDEBED8B8E98E06BD5 /* CDVConfigParser.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; path = CDVConfigParser.h; sourceTree = "<group>"; };
+		5D4BFA0A258B910C95EA4C7A693CA070 /* Capacitor.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = Capacitor.release.xcconfig; sourceTree = "<group>"; };
+		5D9D3A68571933E599A6FF685B5D4AEB /* native-bridge.js */ = {isa = PBXFileReference; includeInIndex = 1; path = "native-bridge.js"; sourceTree = "<group>"; };
+		5E2A8E3EB951462572CB3696B3B2B342 /* CAPPluginMethod.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = CAPPluginMethod.h; path = Capacitor/Capacitor/CAPPluginMethod.h; sourceTree = "<group>"; };
+		61B12281162B2669A9CD4FDB2800B3FF /* Pods-App-frameworks.sh */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.script.sh; path = "Pods-App-frameworks.sh"; sourceTree = "<group>"; };
+		62F4F09EF93C5D9531D701E2B4BAD111 /* CDVPlugin.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; path = CDVPlugin.m; sourceTree = "<group>"; };
+		6346C47BE2D4711BE273C4CA5530C999 /* Capacitor.modulemap */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.module; path = Capacitor.modulemap; sourceTree = "<group>"; };
+		639C579EBC8DB5A51C823730EA9BDA98 /* JSValueEncoder.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = JSValueEncoder.swift; sourceTree = "<group>"; };
+		63A229B94810C32E31A0B3DC1125F9D5 /* CapacitorPreferences-umbrella.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; path = "CapacitorPreferences-umbrella.h"; sourceTree = "<group>"; };
+		69418BAD1B0B39D705E56F294FDC4C21 /* CDVAvailability.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; path = CDVAvailability.h; sourceTree = "<group>"; };
+		6C72FCF7CF7E1A27334D4DC12A408A7B /* CAPBridgedPlugin.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = CAPBridgedPlugin.h; path = Capacitor/Capacitor/CAPBridgedPlugin.h; sourceTree = "<group>"; };
+		6CA66746F86BE55810CFE7AD03678EED /* Foundation.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = Foundation.framework; path = Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS18.0.sdk/System/Library/Frameworks/Foundation.framework; sourceTree = DEVELOPER_DIR; };
+		6D748E1EB3CD22A59197E91481E3FBE9 /* Pods-App-dummy.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; path = "Pods-App-dummy.m"; sourceTree = "<group>"; };
+		6E3A753B69FA5ED4CFF927DAEA817960 /* PluginConfig.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = PluginConfig.swift; path = Capacitor/Capacitor/PluginConfig.swift; sourceTree = "<group>"; };
+		712644423B4DC346F297393E80890D90 /* JS.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = JS.swift; path = Capacitor/Capacitor/JS.swift; sourceTree = "<group>"; };
+		72396CFBF3B4DCA431AF861A27FCB1C4 /* CDVCommandDelegateImpl.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; path = CDVCommandDelegateImpl.m; sourceTree = "<group>"; };
+		73BD0FB85F231B668F2DE4BE1AD85570 /* CapacitorCordova.modulemap */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.module; path = CapacitorCordova.modulemap; sourceTree = "<group>"; };
+		7410D92F93B492372A3F2332D1C20E9B /* CAPBridgedJSTypes.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = CAPBridgedJSTypes.h; path = Capacitor/Capacitor/CAPBridgedJSTypes.h; sourceTree = "<group>"; };
+		75CC559D72A2486B479B7081C019E922 /* NSDictionary+CordovaPreferences.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; path = "NSDictionary+CordovaPreferences.m"; sourceTree = "<group>"; };
+		76836226476D35BC62A098CF501DF10B /* Pods-App.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = "Pods-App.release.xcconfig"; sourceTree = "<group>"; };
+		77305A88DE5D66C4FC86D87D2F95C79A /* Router.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = Router.swift; path = Capacitor/Capacitor/Router.swift; sourceTree = "<group>"; };
+		77860A55F21838CE7B93D1AE555A16D5 /* NotificationHandlerProtocol.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = NotificationHandlerProtocol.swift; path = Capacitor/Capacitor/NotificationHandlerProtocol.swift; sourceTree = "<group>"; };
+		79D7A380E2CBB08C55B18415CD1215CB /* Pods-App-acknowledgements.plist */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.xml; path = "Pods-App-acknowledgements.plist"; sourceTree = "<group>"; };
+		7A5983927ADDC46CBAD32795C39C9AFB /* CapacitorClipboard-prefix.pch */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; path = "CapacitorClipboard-prefix.pch"; sourceTree = "<group>"; };
+		81C02EFD922F2799FBBD2AFAC881CB69 /* WKWebView+Capacitor.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = "WKWebView+Capacitor.m"; path = "Capacitor/Capacitor/WKWebView+Capacitor.m"; sourceTree = "<group>"; };
+		81CFF5B70DB0101D5AA0FDAF66FE0F9E /* CDVPlugin.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; path = CDVPlugin.h; sourceTree = "<group>"; };
+		834D21C0E4F9FF8DDDC23588444B154F /* CDVPluginManager.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; path = CDVPluginManager.m; sourceTree = "<group>"; };
+		83E05144279BE9640EE638484DCD293F /* CDVWebViewProcessPoolFactory.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; path = CDVWebViewProcessPoolFactory.m; sourceTree = "<group>"; };
+		85AB980F69147042DD5189E85BFA71C3 /* CAPApplicationDelegateProxy.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = CAPApplicationDelegateProxy.swift; path = Capacitor/Capacitor/CAPApplicationDelegateProxy.swift; sourceTree = "<group>"; };
+		8773B2E5D7F8A99B50F36D80B9AF21E1 /* Pods-App.modulemap */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.module; path = "Pods-App.modulemap"; sourceTree = "<group>"; };
+		8BB68FBE661B2631D0EC8E8EBD3299E5 /* CAPBridgedPlugin+getMethod.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = "CAPBridgedPlugin+getMethod.swift"; path = "Capacitor/Capacitor/CAPBridgedPlugin+getMethod.swift"; sourceTree = "<group>"; };
+		8D71A6A1D11AB62FE88FF76A2DB059AA /* CDVScreenOrientationDelegate.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; path = CDVScreenOrientationDelegate.h; sourceTree = "<group>"; };
+		8D7DD3F65EE46EFC4C2C93D12FDE4CAC /* README.md */ = {isa = PBXFileReference; includeInIndex = 1; path = README.md; sourceTree = "<group>"; };
+		8E75B29AE1472628C750F928572B5885 /* Pods-App-umbrella.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; path = "Pods-App-umbrella.h"; sourceTree = "<group>"; };
+		9219A701557413889144BF0D8CDA0C31 /* CAPBridgeProtocol.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = CAPBridgeProtocol.swift; path = Capacitor/Capacitor/CAPBridgeProtocol.swift; sourceTree = "<group>"; };
+		9235C3CE4B1D502E01D57F89D06652EE /* JSExport.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = JSExport.swift; path = Capacitor/Capacitor/JSExport.swift; sourceTree = "<group>"; };
+		932178579FB7312D019D3CEE57CA24BE /* PreferencesPlugin.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = PreferencesPlugin.swift; path = ios/Sources/PreferencesPlugin/PreferencesPlugin.swift; sourceTree = "<group>"; };
+		9403D500D4174CEA1FB04FE1121144FD /* UIStatusBarManager+CAPHandleTapAction.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = "UIStatusBarManager+CAPHandleTapAction.m"; path = "Capacitor/Capacitor/UIStatusBarManager+CAPHandleTapAction.m"; sourceTree = "<group>"; };
+		9451F29D325B332875F25F1DBF8E5CB6 /* WKWebView+Capacitor.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = "WKWebView+Capacitor.swift"; path = "Capacitor/Capacitor/WKWebView+Capacitor.swift"; sourceTree = "<group>"; };
+		94D4F21A2DA0D6EB36894A6A9FED7E64 /* CapacitorCordova.podspec */ = {isa = PBXFileReference; explicitFileType = text.script.ruby; includeInIndex = 1; indentWidth = 2; lastKnownFileType = text; path = CapacitorCordova.podspec; sourceTree = "<group>"; tabWidth = 2; xcLanguageSpecificationIdentifier = xcode.lang.ruby; };
+		95E3A0D1965BA7E002C6AA5D4E1E626D /* CapacitorPreferences-Info.plist */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.xml; path = "CapacitorPreferences-Info.plist"; sourceTree = "<group>"; };
+		965F09ABBD9FD749D1A2C3A3D8B88AC3 /* CDVPlugin+Resources.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; path = "CDVPlugin+Resources.m"; sourceTree = "<group>"; };
+		9D940727FF8FB9C785EB98E56350EF41 /* Podfile */ = {isa = PBXFileReference; explicitFileType = text.script.ruby; includeInIndex = 1; indentWidth = 2; lastKnownFileType = text; name = Podfile; path = ../Podfile; sourceTree = SOURCE_ROOT; tabWidth = 2; xcLanguageSpecificationIdentifier = xcode.lang.ruby; };
+		A1380260133CD18C6E0F469AB25B4994 /* README.md */ = {isa = PBXFileReference; includeInIndex = 1; path = README.md; sourceTree = "<group>"; };
+		A17BF3B6E7425F5A9C4B7309A0119335 /* DocLinks.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = DocLinks.swift; path = Capacitor/Capacitor/DocLinks.swift; sourceTree = "<group>"; };
+		A20C8E1A5D6F05341CC2335AA8E83F61 /* CapacitorCordova.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = CapacitorCordova.release.xcconfig; sourceTree = "<group>"; };
+		A6CD4F06A434D6953CF39EB81FF96AB1 /* CapacitorCordova.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = CapacitorCordova.debug.xcconfig; sourceTree = "<group>"; };
+		A978444B4A152F436606618B62BC9B9D /* CAPBridgeDelegate.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = CAPBridgeDelegate.swift; path = Capacitor/Capacitor/CAPBridgeDelegate.swift; sourceTree = "<group>"; };
+		A9E1ADD8D3F79B20771CF4B07B5C2809 /* Preferences.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = Preferences.swift; path = ios/Sources/PreferencesPlugin/Preferences.swift; sourceTree = "<group>"; };
+		AA37998ECD1A0DC845B7EA264AF80484 /* CAPLog.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = CAPLog.swift; path = Capacitor/Capacitor/CAPLog.swift; sourceTree = "<group>"; };
+		AA8B0152013CC20099C9CAEDB4E87445 /* CapacitorCookies.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = CapacitorCookies.swift; sourceTree = "<group>"; };
+		AB5DD3610034E6ECE890FFDE59BF8C65 /* KeyPath.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = KeyPath.swift; path = Capacitor/Capacitor/KeyPath.swift; sourceTree = "<group>"; };
+		ABF799D0213AD21A45D069D04FA370AB /* CAPBridgeViewController.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = CAPBridgeViewController.swift; path = Capacitor/Capacitor/CAPBridgeViewController.swift; sourceTree = "<group>"; };
+		AF952A302812D241DF1EFD4D4D947DB1 /* CAPPlugin.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = CAPPlugin.m; path = Capacitor/Capacitor/CAPPlugin.m; sourceTree = "<group>"; };
+		B337EFCBD150B2AA52B7E4CE499F65AC /* CAPNotifications.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = CAPNotifications.swift; path = Capacitor/Capacitor/CAPNotifications.swift; sourceTree = "<group>"; };
+		B3D583DBA76348A7AFCD4D4012A5287A /* AppDelegate.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; path = AppDelegate.m; sourceTree = "<group>"; };
+		B4BF9B6B5666C1A6F27761F17A87763D /* CapacitorPreferences-dummy.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; path = "CapacitorPreferences-dummy.m"; sourceTree = "<group>"; };
+		B6A997360DBFB5CC74DFB85EBA83641B /* CAPPluginMethod.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = CAPPluginMethod.swift; path = Capacitor/Capacitor/CAPPluginMethod.swift; sourceTree = "<group>"; };
+		B75A5CF9C71CE7F72BC1BC9B45A31FFF /* CAPInstanceConfiguration.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = CAPInstanceConfiguration.m; path = Capacitor/Capacitor/CAPInstanceConfiguration.m; sourceTree = "<group>"; };
+		B76D7FFEF4333335EAFA0B2827258173 /* Pods-App-Info.plist */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.xml; path = "Pods-App-Info.plist"; sourceTree = "<group>"; };
+		B927A270D53862E169972E0B55B37990 /* KeyValueStore.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = KeyValueStore.swift; path = Capacitor/Capacitor/KeyValueStore.swift; sourceTree = "<group>"; };
+		B9FB30C98C84E961443CD0BFBD95C213 /* NSDictionary+CordovaPreferences.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; path = "NSDictionary+CordovaPreferences.h"; sourceTree = "<group>"; };
+		BBFA86477967CC6203A2EB034D6F2723 /* AppDelegate.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; path = AppDelegate.h; sourceTree = "<group>"; };
+		C1DA920B2CB595F77846C69EB048C5C3 /* CDVPluginManager.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; path = CDVPluginManager.h; sourceTree = "<group>"; };
+		C568AE6EE0243DCB76E0FCDD3001FB69 /* CapacitorPreferences.modulemap */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.module; path = CapacitorPreferences.modulemap; sourceTree = "<group>"; };
+		CA23DE0180ADF27CF7E812DAF077D18E /* CapacitorPreferences-prefix.pch */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; path = "CapacitorPreferences-prefix.pch"; sourceTree = "<group>"; };
+		CDB41F80083B9AA0FADF2C971FC562B4 /* CapacitorPreferences.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = CapacitorPreferences.release.xcconfig; sourceTree = "<group>"; };
+		CF07BD63D9C5EA55B4B7E9E538E996E1 /* Pods-App-acknowledgements.markdown */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text; path = "Pods-App-acknowledgements.markdown"; sourceTree = "<group>"; };
+		D0DC3518A162C2554166EF5359170385 /* CapacitorClipboard.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = CapacitorClipboard.debug.xcconfig; sourceTree = "<group>"; };
+		D1CFF6C0344F49931EDA2B9D9086EEBD /* CapacitorClipboard-Info.plist */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.xml; path = "CapacitorClipboard-Info.plist"; sourceTree = "<group>"; };
+		D25DEA2CD207ACC7228CDF3AC0A5EE57 /* CapacitorCordova-prefix.pch */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; path = "CapacitorCordova-prefix.pch"; sourceTree = "<group>"; };
+		D5D21FA1831FB662C8381A2C3EF743F2 /* Data+Capacitor.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = "Data+Capacitor.swift"; path = "Capacitor/Capacitor/Data+Capacitor.swift"; sourceTree = "<group>"; };
+		D609DB4C75DEC22789F54EC5DE61E658 /* CapacitorCordova-Info.plist */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.xml; path = "CapacitorCordova-Info.plist"; sourceTree = "<group>"; };
+		D63D85D65FD9163CE09F54A0A943EBBE /* Capacitor.modulemap */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.module; name = Capacitor.modulemap; path = Capacitor/Capacitor/Capacitor.modulemap; sourceTree = "<group>"; };
+		D6BFFB1655E04725DFCDF6118225FEAA /* CAPBridgeViewController+CDVScreenOrientationDelegate.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = "CAPBridgeViewController+CDVScreenOrientationDelegate.h"; path = "Capacitor/Capacitor/CAPBridgeViewController+CDVScreenOrientationDelegate.h"; sourceTree = "<group>"; };
+		D7BB340938B7A732617D8EC6D620E120 /* CapacitorCordova.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = CapacitorCordova.h; path = CapacitorCordova/CapacitorCordova/CapacitorCordova.h; sourceTree = "<group>"; };
+		D92D2A6ABA6538E49F9E673E072FBCD0 /* ClipboardPlugin.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = ClipboardPlugin.swift; path = ios/Sources/ClipboardPlugin/ClipboardPlugin.swift; sourceTree = "<group>"; };
+		D96729B541E8D880820D38686E711191 /* CapacitorUrlRequest.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = CapacitorUrlRequest.swift; sourceTree = "<group>"; };
+		DA4836F223F64717F3298160A81301FC /* CAPPlugin+LoadInstance.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = "CAPPlugin+LoadInstance.swift"; path = "Capacitor/Capacitor/CAPPlugin+LoadInstance.swift"; sourceTree = "<group>"; };
+		DFD211E0599F13FACC03101E77DB2491 /* PluginCallResult.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = PluginCallResult.swift; path = Capacitor/Capacitor/PluginCallResult.swift; sourceTree = "<group>"; };
+		E03E53874125A8F9A84817F1A79C2BD9 /* CapacitorClipboard-dummy.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; path = "CapacitorClipboard-dummy.m"; sourceTree = "<group>"; };
+		E0B34FE23E85B750898A4612A061C0CE /* CAPInstanceDescriptor.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = CAPInstanceDescriptor.h; path = Capacitor/Capacitor/CAPInstanceDescriptor.h; sourceTree = "<group>"; };
+		E1FC26790CD4F0683F3F5393A0D5CEDB /* Capacitor-dummy.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; path = "Capacitor-dummy.m"; sourceTree = "<group>"; };
+		E241E3325ED8300850179EA5D18DC7FE /* CDVCommandDelegateImpl.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; path = CDVCommandDelegateImpl.h; sourceTree = "<group>"; };
+		E919E6816FFEFD920CFAD337B67293CB /* HttpRequestHandler.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = HttpRequestHandler.swift; sourceTree = "<group>"; };
+		EA7E1973888F462C7F0894926D52E0AB /* Capacitor-prefix.pch */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; path = "Capacitor-prefix.pch"; sourceTree = "<group>"; };
+		ECCDFF79A95573BB1490C91C97DBFD1D /* CAPPluginCall.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = CAPPluginCall.swift; path = Capacitor/Capacitor/CAPPluginCall.swift; sourceTree = "<group>"; };
+		ED20D2BAB19AD1AD87D0E35E9144099C /* CapacitorBridge.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = CapacitorBridge.swift; path = Capacitor/Capacitor/CapacitorBridge.swift; sourceTree = "<group>"; };
+		EDB8C9ACBBD85B912C1048908BCC00F8 /* WebKit.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = WebKit.framework; path = Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS18.0.sdk/System/Library/Frameworks/WebKit.framework; sourceTree = DEVELOPER_DIR; };
+		EF0D82BD2DE5096D6A9EF18DD88CC9B1 /* CAPInstanceDescriptor.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = CAPInstanceDescriptor.m; path = Capacitor/Capacitor/CAPInstanceDescriptor.m; sourceTree = "<group>"; };
+		F1D39E0447F8FF7CAA206734F4BB8039 /* CAPInstancePlugin.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = CAPInstancePlugin.swift; path = Capacitor/Capacitor/CAPInstancePlugin.swift; sourceTree = "<group>"; };
+		F4584508A66CAF051B1608DB36F3B427 /* WebViewAssetHandler.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = WebViewAssetHandler.swift; path = Capacitor/Capacitor/WebViewAssetHandler.swift; sourceTree = "<group>"; };
+		F678F834B812128F97F93E8027AA2CEC /* Clipboard.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = Clipboard.swift; path = ios/Sources/ClipboardPlugin/Clipboard.swift; sourceTree = "<group>"; };
+		F790A23B8FDD81B65ED4A7987EB023F6 /* WebView.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = WebView.swift; sourceTree = "<group>"; };
+		FDCFDC462C4136346D3F4D0B0314DE6B /* CAPPluginMethod.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = CAPPluginMethod.m; path = Capacitor/Capacitor/CAPPluginMethod.m; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		137FD195E06C68002F8038D781EE1CE1 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				455CD8F7855CC7A4FF370977AF09419F /* Foundation.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		27369DAC4D7A0693302BE97EEA6A9A54 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				0A8B8299B6E0EBDDDD0C643C46111955 /* Foundation.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		340B8DC17011CF56EC82A68C211A5E2E /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				3F7C903C69336C945CC3B4EA6B5A7169 /* Foundation.framework in Frameworks */,
+				E6CAA30B7966C2AB61D0D79B3E6CF3A0 /* WebKit.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		64F992647FF630CF17A7D66C5B58529F /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				DB14CD314346A33C41A49BD891BB5B05 /* Foundation.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		8ADE87E37564EB9E28FA3CFEDE35301C /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				3A1A375750D364BDDAE1E2AB8CD787EF /* Foundation.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		03973D02F0317B366CC8A54379EC95A8 /* Pod */ = {
+			isa = PBXGroup;
+			children = (
+				3F1D13F01B02E6D2B63B02068FC75D65 /* CapacitorClipboard.podspec */,
+				26F254745EA0CA76A18F34D10A7108D0 /* LICENSE */,
+				8D7DD3F65EE46EFC4C2C93D12FDE4CAC /* README.md */,
+			);
+			name = Pod;
+			sourceTree = "<group>";
+		};
+		07922BEC56D2FB3262B84B701850271E /* CapacitorClipboard */ = {
+			isa = PBXGroup;
+			children = (
+				F678F834B812128F97F93E8027AA2CEC /* Clipboard.swift */,
+				D92D2A6ABA6538E49F9E673E072FBCD0 /* ClipboardPlugin.swift */,
+				03973D02F0317B366CC8A54379EC95A8 /* Pod */,
+				C6743CEF982C945F3448CF3222709E68 /* Support Files */,
+			);
+			name = CapacitorClipboard;
+			path = "../../../node_modules/@capacitor/clipboard";
+			sourceTree = "<group>";
+		};
+		0DB1B047C4C7A9DB55A7AD6B77F4E342 /* CapacitorPreferences */ = {
+			isa = PBXGroup;
+			children = (
+				A9E1ADD8D3F79B20771CF4B07B5C2809 /* Preferences.swift */,
+				932178579FB7312D019D3CEE57CA24BE /* PreferencesPlugin.swift */,
+				52034A93571684CD3DDC70261BA42CEE /* Pod */,
+				2EAD7AE20FE1A4633F246B13FA4F1149 /* Support Files */,
+			);
+			name = CapacitorPreferences;
+			path = "../../../node_modules/@capacitor/preferences";
+			sourceTree = "<group>";
+		};
+		1628BF05B4CAFDCC3549A101F5A10A17 /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+				D436BFCF28DC3F91BC057EA7A5D1DD60 /* iOS */,
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
+		2334B16479051685F408119300777010 /* assets */ = {
+			isa = PBXGroup;
+			children = (
+				5D9D3A68571933E599A6FF685B5D4AEB /* native-bridge.js */,
+			);
+			name = assets;
+			path = Capacitor/Capacitor/assets;
+			sourceTree = "<group>";
+		};
+		2EAD7AE20FE1A4633F246B13FA4F1149 /* Support Files */ = {
+			isa = PBXGroup;
+			children = (
+				C568AE6EE0243DCB76E0FCDD3001FB69 /* CapacitorPreferences.modulemap */,
+				B4BF9B6B5666C1A6F27761F17A87763D /* CapacitorPreferences-dummy.m */,
+				95E3A0D1965BA7E002C6AA5D4E1E626D /* CapacitorPreferences-Info.plist */,
+				CA23DE0180ADF27CF7E812DAF077D18E /* CapacitorPreferences-prefix.pch */,
+				63A229B94810C32E31A0B3DC1125F9D5 /* CapacitorPreferences-umbrella.h */,
+				420396BA5F4597C613F4D429E36016F3 /* CapacitorPreferences.debug.xcconfig */,
+				CDB41F80083B9AA0FADF2C971FC562B4 /* CapacitorPreferences.release.xcconfig */,
+			);
+			name = "Support Files";
+			path = "../../../ios/App/Pods/Target Support Files/CapacitorPreferences";
+			sourceTree = "<group>";
+		};
+		52034A93571684CD3DDC70261BA42CEE /* Pod */ = {
+			isa = PBXGroup;
+			children = (
+				151D424EB7D131006A7D2C3D2D46805A /* CapacitorPreferences.podspec */,
+				0EAA8159E8EB12310A7A7A1DAAF76BD9 /* LICENSE */,
+				A1380260133CD18C6E0F469AB25B4994 /* README.md */,
+			);
+			name = Pod;
+			sourceTree = "<group>";
+		};
+		5832643698C9991C79E97F6C009112D1 /* Pods-App */ = {
+			isa = PBXGroup;
+			children = (
+				8773B2E5D7F8A99B50F36D80B9AF21E1 /* Pods-App.modulemap */,
+				CF07BD63D9C5EA55B4B7E9E538E996E1 /* Pods-App-acknowledgements.markdown */,
+				79D7A380E2CBB08C55B18415CD1215CB /* Pods-App-acknowledgements.plist */,
+				6D748E1EB3CD22A59197E91481E3FBE9 /* Pods-App-dummy.m */,
+				61B12281162B2669A9CD4FDB2800B3FF /* Pods-App-frameworks.sh */,
+				B76D7FFEF4333335EAFA0B2827258173 /* Pods-App-Info.plist */,
+				8E75B29AE1472628C750F928572B5885 /* Pods-App-umbrella.h */,
+				09209143938B2386BB3906033655559D /* Pods-App.debug.xcconfig */,
+				76836226476D35BC62A098CF501DF10B /* Pods-App.release.xcconfig */,
+			);
+			name = "Pods-App";
+			path = "Target Support Files/Pods-App";
+			sourceTree = "<group>";
+		};
+		58EC7B847E0FFA946E7BAA401DBBBDD3 /* Capacitor */ = {
+			isa = PBXGroup;
+			children = (
+				201D72D81CA289BFCA0DD68A7C71D013 /* AppUUID.swift */,
+				0D6CD5B554A1E6538977572EAD6E74F6 /* Array+Capacitor.swift */,
+				2A7252FE8E5D2673C3911A3D1408F085 /* Capacitor.h */,
+				ED20D2BAB19AD1AD87D0E35E9144099C /* CapacitorBridge.swift */,
+				40C747ED077FC09ECA9392E5DA5E0CAE /* CapacitorExtension.swift */,
+				85AB980F69147042DD5189E85BFA71C3 /* CAPApplicationDelegateProxy.swift */,
+				265EA970B736FE759A87A5D0FCE34CD8 /* CAPBridge.swift */,
+				A978444B4A152F436606618B62BC9B9D /* CAPBridgeDelegate.swift */,
+				7410D92F93B492372A3F2332D1C20E9B /* CAPBridgedJSTypes.h */,
+				455958C0A1E28D339C9156B4A35DB166 /* CAPBridgedJSTypes.m */,
+				6C72FCF7CF7E1A27334D4DC12A408A7B /* CAPBridgedPlugin.h */,
+				8BB68FBE661B2631D0EC8E8EBD3299E5 /* CAPBridgedPlugin+getMethod.swift */,
+				9219A701557413889144BF0D8CDA0C31 /* CAPBridgeProtocol.swift */,
+				ABF799D0213AD21A45D069D04FA370AB /* CAPBridgeViewController.swift */,
+				D6BFFB1655E04725DFCDF6118225FEAA /* CAPBridgeViewController+CDVScreenOrientationDelegate.h */,
+				2CB9FF214A826B794587EC9F988D7846 /* CAPBridgeViewController+CDVScreenOrientationDelegate.m */,
+				5C55961797502E01865C6A6A503AD446 /* CAPFile.swift */,
+				09DE01B9A64C55BA31E69083FAB917F4 /* CAPInstanceConfiguration.h */,
+				B75A5CF9C71CE7F72BC1BC9B45A31FFF /* CAPInstanceConfiguration.m */,
+				535C68E2C7C3E3530872561737128F81 /* CAPInstanceConfiguration.swift */,
+				E0B34FE23E85B750898A4612A061C0CE /* CAPInstanceDescriptor.h */,
+				EF0D82BD2DE5096D6A9EF18DD88CC9B1 /* CAPInstanceDescriptor.m */,
+				1691791E6FB43D261A13D165DA6E1445 /* CAPInstanceDescriptor.swift */,
+				F1D39E0447F8FF7CAA206734F4BB8039 /* CAPInstancePlugin.swift */,
+				AA37998ECD1A0DC845B7EA264AF80484 /* CAPLog.swift */,
+				B337EFCBD150B2AA52B7E4CE499F65AC /* CAPNotifications.swift */,
+				01E0B7B8C1CFB96588340D49184D53AA /* CAPPlugin.h */,
+				AF952A302812D241DF1EFD4D4D947DB1 /* CAPPlugin.m */,
+				DA4836F223F64717F3298160A81301FC /* CAPPlugin+LoadInstance.swift */,
+				07CAA3447ECD4C6E868EE85F70C06345 /* CAPPluginCall.h */,
+				520EF9105AE4352AEE3B4EB2CCE6EB14 /* CAPPluginCall.m */,
+				ECCDFF79A95573BB1490C91C97DBFD1D /* CAPPluginCall.swift */,
+				5E2A8E3EB951462572CB3696B3B2B342 /* CAPPluginMethod.h */,
+				FDCFDC462C4136346D3F4D0B0314DE6B /* CAPPluginMethod.m */,
+				B6A997360DBFB5CC74DFB85EBA83641B /* CAPPluginMethod.swift */,
+				D5D21FA1831FB662C8381A2C3EF743F2 /* Data+Capacitor.swift */,
+				A17BF3B6E7425F5A9C4B7309A0119335 /* DocLinks.swift */,
+				712644423B4DC346F297393E80890D90 /* JS.swift */,
+				9235C3CE4B1D502E01D57F89D06652EE /* JSExport.swift */,
+				2F4642EE808474C8F65118F0EEEDB8E8 /* JSTypes.swift */,
+				AB5DD3610034E6ECE890FFDE59BF8C65 /* KeyPath.swift */,
+				B927A270D53862E169972E0B55B37990 /* KeyValueStore.swift */,
+				77860A55F21838CE7B93D1AE555A16D5 /* NotificationHandlerProtocol.swift */,
+				44DC4DA94D3265FF355EBCD164DB73A3 /* NotificationRouter.swift */,
+				DFD211E0599F13FACC03101E77DB2491 /* PluginCallResult.swift */,
+				6E3A753B69FA5ED4CFF927DAEA817960 /* PluginConfig.swift */,
+				42C815E8B5D15D1DC4B73E748BCABD94 /* PrivacyInfo.xcprivacy */,
+				77305A88DE5D66C4FC86D87D2F95C79A /* Router.swift */,
+				2328582C14B64B367D816031AAA8D8EE /* TmpViewController.swift */,
+				2CC4E735563B2FE0E36DAFBC7BB5FC93 /* UIColor.swift */,
+				9403D500D4174CEA1FB04FE1121144FD /* UIStatusBarManager+CAPHandleTapAction.m */,
+				F4584508A66CAF051B1608DB36F3B427 /* WebViewAssetHandler.swift */,
+				2FBC5C445A2814BF8FA2F742BDA0028D /* WebViewDelegationHandler.swift */,
+				81C02EFD922F2799FBBD2AFAC881CB69 /* WKWebView+Capacitor.m */,
+				9451F29D325B332875F25F1DBF8E5CB6 /* WKWebView+Capacitor.swift */,
+				2334B16479051685F408119300777010 /* assets */,
+				C5010BF2B75976996AD1E32A33DA7EC4 /* Codable */,
+				EAF96E0DC2DA85A6CB15586167811054 /* Plugins */,
+				E1DC5EAF93C273A280E88A517FB22D89 /* Pod */,
+				81E19CA4030502F516B17447BB08A168 /* Support Files */,
+			);
+			name = Capacitor;
+			path = "../../../node_modules/@capacitor/ios";
+			sourceTree = "<group>";
+		};
+		5EC2192002BD1B87AC14E20931A4AA39 /* Pod */ = {
+			isa = PBXGroup;
+			children = (
+				44DF12512E69718ABB425599B048D758 /* CapacitorCordova.modulemap */,
+				94D4F21A2DA0D6EB36894A6A9FED7E64 /* CapacitorCordova.podspec */,
+			);
+			name = Pod;
+			sourceTree = "<group>";
+		};
+		7C6D044F0CD972C5CAB37A7A0E4EE782 /* Targets Support Files */ = {
+			isa = PBXGroup;
+			children = (
+				5832643698C9991C79E97F6C009112D1 /* Pods-App */,
+			);
+			name = "Targets Support Files";
+			sourceTree = "<group>";
+		};
+		81E19CA4030502F516B17447BB08A168 /* Support Files */ = {
+			isa = PBXGroup;
+			children = (
+				6346C47BE2D4711BE273C4CA5530C999 /* Capacitor.modulemap */,
+				E1FC26790CD4F0683F3F5393A0D5CEDB /* Capacitor-dummy.m */,
+				39984BE0F8A72261514B39A00FCDF3A5 /* Capacitor-Info.plist */,
+				EA7E1973888F462C7F0894926D52E0AB /* Capacitor-prefix.pch */,
+				079402C2CC30054543580DFF37A73B92 /* Capacitor.debug.xcconfig */,
+				5D4BFA0A258B910C95EA4C7A693CA070 /* Capacitor.release.xcconfig */,
+			);
+			name = "Support Files";
+			path = "../../../ios/App/Pods/Target Support Files/Capacitor";
+			sourceTree = "<group>";
+		};
+		974B612C0FC2D31F9DBA0A5FD5E37EE2 /* CapacitorCordova */ = {
+			isa = PBXGroup;
+			children = (
+				D7BB340938B7A732617D8EC6D620E120 /* CapacitorCordova.h */,
+				178A577F920F540C9FAEC18D2556903A /* PrivacyInfo.xcprivacy */,
+				F009F3205DB46836FBA09FF6EA298113 /* Classes */,
+				5EC2192002BD1B87AC14E20931A4AA39 /* Pod */,
+				B7CF0BD9F4F46EB766EEA45B0C8CCB46 /* Support Files */,
+			);
+			name = CapacitorCordova;
+			path = "../../../node_modules/@capacitor/ios";
+			sourceTree = "<group>";
+		};
+		B7CF0BD9F4F46EB766EEA45B0C8CCB46 /* Support Files */ = {
+			isa = PBXGroup;
+			children = (
+				73BD0FB85F231B668F2DE4BE1AD85570 /* CapacitorCordova.modulemap */,
+				064A080FFEADE776207066D9CBA453AE /* CapacitorCordova-dummy.m */,
+				D609DB4C75DEC22789F54EC5DE61E658 /* CapacitorCordova-Info.plist */,
+				D25DEA2CD207ACC7228CDF3AC0A5EE57 /* CapacitorCordova-prefix.pch */,
+				A6CD4F06A434D6953CF39EB81FF96AB1 /* CapacitorCordova.debug.xcconfig */,
+				A20C8E1A5D6F05341CC2335AA8E83F61 /* CapacitorCordova.release.xcconfig */,
+			);
+			name = "Support Files";
+			path = "../../../ios/App/Pods/Target Support Files/CapacitorCordova";
+			sourceTree = "<group>";
+		};
+		C5010BF2B75976996AD1E32A33DA7EC4 /* Codable */ = {
+			isa = PBXGroup;
+			children = (
+				34F6D52B3F1B7967163E49564C7F86ED /* JSValueDecoder.swift */,
+				639C579EBC8DB5A51C823730EA9BDA98 /* JSValueEncoder.swift */,
+			);
+			name = Codable;
+			path = Capacitor/Capacitor/Codable;
+			sourceTree = "<group>";
+		};
+		C6743CEF982C945F3448CF3222709E68 /* Support Files */ = {
+			isa = PBXGroup;
+			children = (
+				2A603FF07020EAC276BBFA9A74AEE8A3 /* CapacitorClipboard.modulemap */,
+				E03E53874125A8F9A84817F1A79C2BD9 /* CapacitorClipboard-dummy.m */,
+				D1CFF6C0344F49931EDA2B9D9086EEBD /* CapacitorClipboard-Info.plist */,
+				7A5983927ADDC46CBAD32795C39C9AFB /* CapacitorClipboard-prefix.pch */,
+				26AF7C17107AE0B2008518E78F418FC9 /* CapacitorClipboard-umbrella.h */,
+				D0DC3518A162C2554166EF5359170385 /* CapacitorClipboard.debug.xcconfig */,
+				2D511F889BE7C97ABBB62A68AC3CEE66 /* CapacitorClipboard.release.xcconfig */,
+			);
+			name = "Support Files";
+			path = "../../../ios/App/Pods/Target Support Files/CapacitorClipboard";
+			sourceTree = "<group>";
+		};
+		CD4E79BEB4D43A11E63951C3AF37800D /* Development Pods */ = {
+			isa = PBXGroup;
+			children = (
+				58EC7B847E0FFA946E7BAA401DBBBDD3 /* Capacitor */,
+				07922BEC56D2FB3262B84B701850271E /* CapacitorClipboard */,
+				974B612C0FC2D31F9DBA0A5FD5E37EE2 /* CapacitorCordova */,
+				0DB1B047C4C7A9DB55A7AD6B77F4E342 /* CapacitorPreferences */,
+			);
+			name = "Development Pods";
+			sourceTree = "<group>";
+		};
+		CF1408CF629C7361332E53B88F7BD30C = {
+			isa = PBXGroup;
+			children = (
+				9D940727FF8FB9C785EB98E56350EF41 /* Podfile */,
+				CD4E79BEB4D43A11E63951C3AF37800D /* Development Pods */,
+				1628BF05B4CAFDCC3549A101F5A10A17 /* Frameworks */,
+				D77E2649B058F4156F3827E0EB400D3A /* Products */,
+				7C6D044F0CD972C5CAB37A7A0E4EE782 /* Targets Support Files */,
+			);
+			sourceTree = "<group>";
+		};
+		D436BFCF28DC3F91BC057EA7A5D1DD60 /* iOS */ = {
+			isa = PBXGroup;
+			children = (
+				6CA66746F86BE55810CFE7AD03678EED /* Foundation.framework */,
+				EDB8C9ACBBD85B912C1048908BCC00F8 /* WebKit.framework */,
+			);
+			name = iOS;
+			sourceTree = "<group>";
+		};
+		D77E2649B058F4156F3827E0EB400D3A /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				44D6062E8C618EC2B8F1D7229E8AD501 /* Capacitor */,
+				5C92BB06CFF0C7F500E0DEADE4CC9C0F /* CapacitorClipboard */,
+				1ABFDA3391AEBA42EFB0FEBF824A6E34 /* CapacitorCordova */,
+				3DACEBA8D9FF185120299BBB519CA59B /* CapacitorPreferences */,
+				5BEF4602752E47C46E8C10FB8B4B57F2 /* Pods-App */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		E1DC5EAF93C273A280E88A517FB22D89 /* Pod */ = {
+			isa = PBXGroup;
+			children = (
+				D63D85D65FD9163CE09F54A0A943EBBE /* Capacitor.modulemap */,
+				1B3926F29A845016DC1BA2C2FB69BFB8 /* Capacitor.podspec */,
+			);
+			name = Pod;
+			sourceTree = "<group>";
+		};
+		EA80DB78D145436FB069983FD1FEFDB7 /* Public */ = {
+			isa = PBXGroup;
+			children = (
+				BBFA86477967CC6203A2EB034D6F2723 /* AppDelegate.h */,
+				B3D583DBA76348A7AFCD4D4012A5287A /* AppDelegate.m */,
+				580D83B6E09E019977F52EFED40294C4 /* CDV.h */,
+				69418BAD1B0B39D705E56F294FDC4C21 /* CDVAvailability.h */,
+				2859FDC02D9A8810F88531ADD85CAE3C /* CDVCommandDelegate.h */,
+				E241E3325ED8300850179EA5D18DC7FE /* CDVCommandDelegateImpl.h */,
+				72396CFBF3B4DCA431AF861A27FCB1C4 /* CDVCommandDelegateImpl.m */,
+				5D3A4F83E74625EDEBED8B8E98E06BD5 /* CDVConfigParser.h */,
+				1FDA211D2BE32329D5A3CB01EBEF7746 /* CDVConfigParser.m */,
+				115C9E9159A2469E2E4E2EB7E11C6CD1 /* CDVInvokedUrlCommand.h */,
+				4F2136738DB68C4E5C45B03F221F4AC3 /* CDVInvokedUrlCommand.m */,
+				81CFF5B70DB0101D5AA0FDAF66FE0F9E /* CDVPlugin.h */,
+				62F4F09EF93C5D9531D701E2B4BAD111 /* CDVPlugin.m */,
+				3772D6FC171B37A617B1B091BFC12CBB /* CDVPlugin+Resources.h */,
+				965F09ABBD9FD749D1A2C3A3D8B88AC3 /* CDVPlugin+Resources.m */,
+				C1DA920B2CB595F77846C69EB048C5C3 /* CDVPluginManager.h */,
+				834D21C0E4F9FF8DDDC23588444B154F /* CDVPluginManager.m */,
+				1D6B7E043C3330415CE72AD5D5F66BA4 /* CDVPluginResult.h */,
+				3593A8F69DE7BC465D1C167AA0611F5C /* CDVPluginResult.m */,
+				8D71A6A1D11AB62FE88FF76A2DB059AA /* CDVScreenOrientationDelegate.h */,
+				0AE72948396CDD6F1A66634AA995EB2E /* CDVURLProtocol.h */,
+				114F1998A4C24F52B9D89EB8D4DB65CC /* CDVURLProtocol.m */,
+				2065AC46246406830ECD6F7BEA685AA8 /* CDVViewController.h */,
+				01C1A73A0CCABA25A8F4749AEB9EB8B7 /* CDVViewController.m */,
+				3D81DB0E1D0DE5B1CDDE5D9AFD406010 /* CDVWebViewProcessPoolFactory.h */,
+				83E05144279BE9640EE638484DCD293F /* CDVWebViewProcessPoolFactory.m */,
+				B9FB30C98C84E961443CD0BFBD95C213 /* NSDictionary+CordovaPreferences.h */,
+				75CC559D72A2486B479B7081C019E922 /* NSDictionary+CordovaPreferences.m */,
+			);
+			name = Public;
+			path = Public;
+			sourceTree = "<group>";
+		};
+		EAF96E0DC2DA85A6CB15586167811054 /* Plugins */ = {
+			isa = PBXGroup;
+			children = (
+				5864D536DF20E1BA176B76ECFC72DEFE /* CapacitorCookieManager.swift */,
+				AA8B0152013CC20099C9CAEDB4E87445 /* CapacitorCookies.swift */,
+				47DBE427B36CD1C0FB0399BE415F9D60 /* CapacitorHttp.swift */,
+				D96729B541E8D880820D38686E711191 /* CapacitorUrlRequest.swift */,
+				4D43333B58587FC7DF63F2814EBF632A /* Console.swift */,
+				E919E6816FFEFD920CFAD337B67293CB /* HttpRequestHandler.swift */,
+				F790A23B8FDD81B65ED4A7987EB023F6 /* WebView.swift */,
+			);
+			name = Plugins;
+			path = Capacitor/Capacitor/Plugins;
+			sourceTree = "<group>";
+		};
+		F009F3205DB46836FBA09FF6EA298113 /* Classes */ = {
+			isa = PBXGroup;
+			children = (
+				EA80DB78D145436FB069983FD1FEFDB7 /* Public */,
+			);
+			name = Classes;
+			path = CapacitorCordova/CapacitorCordova/Classes;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXHeadersBuildPhase section */
+		11C6711C707B9B944F0605454463AAC4 /* Headers */ = {
+			isa = PBXHeadersBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				6FBB322EFDC24D0A7B610E98E4BF1558 /* Pods-App-umbrella.h in Headers */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		1AA5471D29DB2FE0A5F2DCBC0801102F /* Headers */ = {
+			isa = PBXHeadersBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				926BF4474C23361F1CBB6972C18294C7 /* Capacitor.h in Headers */,
+				3AD12CA3257D333D693EF402B0D37050 /* CAPBridgedJSTypes.h in Headers */,
+				D6CD38508B1A1BA95FE5DDD0D475C48F /* CAPBridgedPlugin.h in Headers */,
+				4AC0806A2014559389ED0D5F5864898F /* CAPBridgeViewController+CDVScreenOrientationDelegate.h in Headers */,
+				CFD73DDF6ECC44D5319C1C3220DDE419 /* CAPInstanceConfiguration.h in Headers */,
+				55EFE2AD906557A4B67F8121371C3A73 /* CAPInstanceDescriptor.h in Headers */,
+				BB87CDD8BC95A41CC36A5F310531447D /* CAPPlugin.h in Headers */,
+				148484B94011D20A3216BC1BA9BD0BC1 /* CAPPluginCall.h in Headers */,
+				7AA91E8502C6B20AA53707E2C588976E /* CAPPluginMethod.h in Headers */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		4FBC50E316DFCEED93A9188E05CD4613 /* Headers */ = {
+			isa = PBXHeadersBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				3E2DF32241CE6B8279E56D0E4A726B41 /* CapacitorClipboard-umbrella.h in Headers */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		8D77B07043A7EB5E153955FDE5F93E38 /* Headers */ = {
+			isa = PBXHeadersBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				DE336C5F73DDC1D3E70551AF0A700EA3 /* CapacitorPreferences-umbrella.h in Headers */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		CB2CD9226D22E83E0C7152D9934322CB /* Headers */ = {
+			isa = PBXHeadersBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				ABB93E1C40A0C9FFE0F450CA6C094C4C /* AppDelegate.h in Headers */,
+				EAC1B9436A79CE4397F01B47E950CADD /* CapacitorCordova.h in Headers */,
+				B17259B09095860C4065B0006F10CAF6 /* CDV.h in Headers */,
+				84FF86A44524CBEDEED8704B859FCAB8 /* CDVAvailability.h in Headers */,
+				83BFDB369C429DF19FD4E16BB6671B2F /* CDVCommandDelegate.h in Headers */,
+				A373CE3D19CA0F8BD26A00C5CE7664D5 /* CDVCommandDelegateImpl.h in Headers */,
+				E52A9224FF68584D030B71E88E8DA9B1 /* CDVConfigParser.h in Headers */,
+				DD4F973DE25F4E8363965DB76D1DA4FF /* CDVInvokedUrlCommand.h in Headers */,
+				943E3E12EB34CE48077210E4384420B6 /* CDVPlugin.h in Headers */,
+				A12D4A6A84C0E8ADDB7DF24DE5FA53DE /* CDVPlugin+Resources.h in Headers */,
+				AD81875AB5D65483485F088FBAA9960E /* CDVPluginManager.h in Headers */,
+				F4FD1BFBAE6C67711CBB272ABB9B0E9A /* CDVPluginResult.h in Headers */,
+				9ED3D0DC7421BC5CA88BEB73E0ADA46F /* CDVScreenOrientationDelegate.h in Headers */,
+				558796F96D9D168F61755ACF79C778D9 /* CDVURLProtocol.h in Headers */,
+				1D4CBD44D69A9801115C1CD84E164664 /* CDVViewController.h in Headers */,
+				AEEE16EE805559CB6AD1CA8F58571455 /* CDVWebViewProcessPoolFactory.h in Headers */,
+				EDC65050B66992CDC43D1DF3BD73F505 /* NSDictionary+CordovaPreferences.h in Headers */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXHeadersBuildPhase section */
+
+/* Begin PBXNativeTarget section */
+		0ECF3D6BFCC08377AE23B027EE1D4371 /* Capacitor */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 1358F1177FC46BA6C6E04FEEDC769D46 /* Build configuration list for PBXNativeTarget "Capacitor" */;
+			buildPhases = (
+				1AA5471D29DB2FE0A5F2DCBC0801102F /* Headers */,
+				4A86A4190E10CBABC0872760136FC5AA /* Sources */,
+				137FD195E06C68002F8038D781EE1CE1 /* Frameworks */,
+				0839094697C7E32ACFB8CF80AD7D0194 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				6FFACD83DD64C821BD7E0A7E30477EEB /* PBXTargetDependency */,
+			);
+			name = Capacitor;
+			productName = Capacitor;
+			productReference = 44D6062E8C618EC2B8F1D7229E8AD501 /* Capacitor */;
+			productType = "com.apple.product-type.framework";
+		};
+		2CB7081DCC537BEAD8AEDFD2CAB5112E /* CapacitorPreferences */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 673F8A01476CDA6A805C49C6578743D9 /* Build configuration list for PBXNativeTarget "CapacitorPreferences" */;
+			buildPhases = (
+				8D77B07043A7EB5E153955FDE5F93E38 /* Headers */,
+				2BA861A44C602DDE90FFA2098E419B09 /* Sources */,
+				8ADE87E37564EB9E28FA3CFEDE35301C /* Frameworks */,
+				FAB372DEECA509391D5F8C459F1A60AE /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				58DA866BD401104370BFF0B57C38827E /* PBXTargetDependency */,
+			);
+			name = CapacitorPreferences;
+			productName = CapacitorPreferences;
+			productReference = 3DACEBA8D9FF185120299BBB519CA59B /* CapacitorPreferences */;
+			productType = "com.apple.product-type.framework";
+		};
+		400AE44335852A2D8D746557E21E8EB0 /* CapacitorCordova */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 8481A6F74442226E9BA573BC1B5CEDC8 /* Build configuration list for PBXNativeTarget "CapacitorCordova" */;
+			buildPhases = (
+				CB2CD9226D22E83E0C7152D9934322CB /* Headers */,
+				0C5ABDD83BDE292667740FC948C80929 /* Sources */,
+				340B8DC17011CF56EC82A68C211A5E2E /* Frameworks */,
+				178819B9CA708373F28CB33F984DFB34 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = CapacitorCordova;
+			productName = Cordova;
+			productReference = 1ABFDA3391AEBA42EFB0FEBF824A6E34 /* CapacitorCordova */;
+			productType = "com.apple.product-type.framework";
+		};
+		5C415F33D02A6F89DB713EFB9D75A3FB /* Pods-App */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 97025748CCF7B9AC0E8408EA641E67D8 /* Build configuration list for PBXNativeTarget "Pods-App" */;
+			buildPhases = (
+				11C6711C707B9B944F0605454463AAC4 /* Headers */,
+				032207EF14E1FA50880F8EDA2475A27D /* Sources */,
+				64F992647FF630CF17A7D66C5B58529F /* Frameworks */,
+				622A4ED1ECEC129175A41EAD9B334A84 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				F31F64120D20766BA63F8C47D53395DB /* PBXTargetDependency */,
+				8FC3F875B21ADA52C968D3D0AFA17495 /* PBXTargetDependency */,
+				EE0C4CCD97C796DDA94C2B74FCE69FD9 /* PBXTargetDependency */,
+				A2C0B2C73E49D262CCD85077A7314C76 /* PBXTargetDependency */,
+			);
+			name = "Pods-App";
+			productName = Pods_App;
+			productReference = 5BEF4602752E47C46E8C10FB8B4B57F2 /* Pods-App */;
+			productType = "com.apple.product-type.framework";
+		};
+		C94EF57F1C34467695D7894D68302781 /* CapacitorClipboard */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 1E1036F3BCD5E3955B5CBED7EE92D471 /* Build configuration list for PBXNativeTarget "CapacitorClipboard" */;
+			buildPhases = (
+				4FBC50E316DFCEED93A9188E05CD4613 /* Headers */,
+				F30685BBAA24AEA1C38CE568BF443EEF /* Sources */,
+				27369DAC4D7A0693302BE97EEA6A9A54 /* Frameworks */,
+				AD7557CDEEDC802185EEA60D968F4C69 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				C3B222AF589D5FE37B86492F82D4907B /* PBXTargetDependency */,
+			);
+			name = CapacitorClipboard;
+			productName = CapacitorClipboard;
+			productReference = 5C92BB06CFF0C7F500E0DEADE4CC9C0F /* CapacitorClipboard */;
+			productType = "com.apple.product-type.framework";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		BFDFE7DC352907FC980B868725387E98 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				LastSwiftUpdateCheck = 1600;
+				LastUpgradeCheck = 1600;
+			};
+			buildConfigurationList = 4821239608C13582E20E6DA73FD5F1F9 /* Build configuration list for PBXProject "Pods" */;
+			compatibilityVersion = "Xcode 8.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				en,
+			);
+			mainGroup = CF1408CF629C7361332E53B88F7BD30C;
+			minimizedProjectReferenceProxies = 0;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = D77E2649B058F4156F3827E0EB400D3A /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				0ECF3D6BFCC08377AE23B027EE1D4371 /* Capacitor */,
+				C94EF57F1C34467695D7894D68302781 /* CapacitorClipboard */,
+				400AE44335852A2D8D746557E21E8EB0 /* CapacitorCordova */,
+				2CB7081DCC537BEAD8AEDFD2CAB5112E /* CapacitorPreferences */,
+				5C415F33D02A6F89DB713EFB9D75A3FB /* Pods-App */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		0839094697C7E32ACFB8CF80AD7D0194 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				9C1F9C1B8E5BA5A84502172BCFE12B5E /* native-bridge.js in Resources */,
+				B2E9029E480D0080EC6E60289094AB72 /* PrivacyInfo.xcprivacy in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		178819B9CA708373F28CB33F984DFB34 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				B0BBFAAC498164D70747D60D7D13F21F /* PrivacyInfo.xcprivacy in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		622A4ED1ECEC129175A41EAD9B334A84 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		AD7557CDEEDC802185EEA60D968F4C69 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		FAB372DEECA509391D5F8C459F1A60AE /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		032207EF14E1FA50880F8EDA2475A27D /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				8226C4F3CD5FAF7FB0F61636A23542E1 /* Pods-App-dummy.m in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		0C5ABDD83BDE292667740FC948C80929 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				B633AB74BE746F111FFC07AD762C79AF /* AppDelegate.m in Sources */,
+				4080075C254CCE539D5F71F30CDEBFF1 /* CapacitorCordova-dummy.m in Sources */,
+				3D07EE58E206CB93FBF42B2CD91212DF /* CDVCommandDelegateImpl.m in Sources */,
+				686D65EA1BB767F9BBA439522226295F /* CDVConfigParser.m in Sources */,
+				00CA1B72E433F2B7A88615C1D198C8EF /* CDVInvokedUrlCommand.m in Sources */,
+				2F8F5054959695F1897E0F1E0D15653B /* CDVPlugin.m in Sources */,
+				873564855CE0810278F57838992BCC99 /* CDVPlugin+Resources.m in Sources */,
+				F08397D46389032F640AB14A5D602EC6 /* CDVPluginManager.m in Sources */,
+				483E174875207168F30BB81200631BCA /* CDVPluginResult.m in Sources */,
+				34128BBC31EDA95AB92B367C296DB3B9 /* CDVURLProtocol.m in Sources */,
+				54BF16AD8E7D3C7209CC1015154B8938 /* CDVViewController.m in Sources */,
+				46B3D119F87884A5EBF7EA61F905EDD9 /* CDVWebViewProcessPoolFactory.m in Sources */,
+				D2BDFF02BF24A2FCB42C74E47E0B4614 /* NSDictionary+CordovaPreferences.m in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		2BA861A44C602DDE90FFA2098E419B09 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				878C3E7FD3E6650EC65510F2E6BC37C1 /* CapacitorPreferences-dummy.m in Sources */,
+				F0F9408135524746C452B8B286D2317F /* Preferences.swift in Sources */,
+				0CE39341E441E0854BC3DA0DEF2FB771 /* PreferencesPlugin.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		4A86A4190E10CBABC0872760136FC5AA /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				50863686AB6B6196890A09AAE726E658 /* AppUUID.swift in Sources */,
+				8DE10B99512182473CA2304F2070822E /* Array+Capacitor.swift in Sources */,
+				0AB4E89D6FC63845C9FDB851E5D52CC7 /* Capacitor-dummy.m in Sources */,
+				327E984A491A3E3EB52493C8DB81100A /* CapacitorBridge.swift in Sources */,
+				16B251EB6A83FE604272BD30D4FAD574 /* CapacitorCookieManager.swift in Sources */,
+				5F4219EE95D33468A93E5A875875F2D3 /* CapacitorCookies.swift in Sources */,
+				F7BC30D3450EF21565050F7DC51957CF /* CapacitorExtension.swift in Sources */,
+				C871DDF22E045F060AF68E5ECDFC915D /* CapacitorHttp.swift in Sources */,
+				FCEC14DCD7DDD03F45CB5AA201B0DC0A /* CapacitorUrlRequest.swift in Sources */,
+				77461120BA1152F42209C37867BCAD4B /* CAPApplicationDelegateProxy.swift in Sources */,
+				BCC940A903FF43C7A94FCA37C7AB95CA /* CAPBridge.swift in Sources */,
+				BC1514EB01AEB374BE5A948C784421EB /* CAPBridgeDelegate.swift in Sources */,
+				ACE0BA25A03A0875BB0F05AE481AC770 /* CAPBridgedJSTypes.m in Sources */,
+				715D1FE19485A4C65602B96AECC5DBC8 /* CAPBridgedPlugin+getMethod.swift in Sources */,
+				D9A8B697544BC108ED382C33B77592D5 /* CAPBridgeProtocol.swift in Sources */,
+				83DBA2E1D823800BEAC9780B21BE5E64 /* CAPBridgeViewController.swift in Sources */,
+				34B652A5E22A015C3B71EDE26FCD1DB6 /* CAPBridgeViewController+CDVScreenOrientationDelegate.m in Sources */,
+				683C6680A2A56EE28555C02D57F86874 /* CAPFile.swift in Sources */,
+				2AC0D298592E771EB03700A8902394C5 /* CAPInstanceConfiguration.m in Sources */,
+				408866E7D0FB345E8133D47C07FEDDCB /* CAPInstanceConfiguration.swift in Sources */,
+				542EBF45393C3D3DB5FAFBAB5D9F2777 /* CAPInstanceDescriptor.m in Sources */,
+				5ADD5C55722C524CAC9AEC68ECF27218 /* CAPInstanceDescriptor.swift in Sources */,
+				C7F547C3B92726CCA9E83707A7D42DFE /* CAPInstancePlugin.swift in Sources */,
+				3C701DB1C93818262BD5735C19490A18 /* CAPLog.swift in Sources */,
+				B256702A4847FA46B7AC6C067CF1F73D /* CAPNotifications.swift in Sources */,
+				810D5D66AA538B091B3DC3ABCA1E07C7 /* CAPPlugin.m in Sources */,
+				DDE5C5238B823838C00C8AE5014E0854 /* CAPPlugin+LoadInstance.swift in Sources */,
+				D3340E401E1271AC032C8ADCA9D10F21 /* CAPPluginCall.m in Sources */,
+				700649BE83ABDF695E9F2848CA81BC7F /* CAPPluginCall.swift in Sources */,
+				1EE36B55718C1EBF1A53123D2DA45E2C /* CAPPluginMethod.m in Sources */,
+				EF1F527CAFD1E0D5DD05ADE1F6E16F5E /* CAPPluginMethod.swift in Sources */,
+				ADABD8335A56B0DA5FE4F1466CAC772F /* Console.swift in Sources */,
+				9BB717DC2E8659AAC25BEAF4E17482BC /* Data+Capacitor.swift in Sources */,
+				BC46049EBE1D995F59FFCE39BD4EF32F /* DocLinks.swift in Sources */,
+				47F8EB4070D5CD8CFA4D6A92D5546070 /* HttpRequestHandler.swift in Sources */,
+				B7FA5F27E9AF635ED09CFB343AE2E862 /* JS.swift in Sources */,
+				24E19E97958193435F46ED33548D8122 /* JSExport.swift in Sources */,
+				8E78E76A6A66B3387192307F646A6A16 /* JSTypes.swift in Sources */,
+				5B22A68CBF9F922E8DC99E96DD5EBF9A /* JSValueDecoder.swift in Sources */,
+				FD136119D9DAA016C9138D73E987E584 /* JSValueEncoder.swift in Sources */,
+				1AC45C34590FC6E0B9EC3BE900F369D4 /* KeyPath.swift in Sources */,
+				3F371B462FFFE2105841998EB0720DA9 /* KeyValueStore.swift in Sources */,
+				17552EB72DC3ABD0374880B3A2223221 /* NotificationHandlerProtocol.swift in Sources */,
+				2E6527D1E094F3CCE8D3B28A4C690AA3 /* NotificationRouter.swift in Sources */,
+				468703995825BBDEFBAC1FCA87A5B646 /* PluginCallResult.swift in Sources */,
+				A66AD5832160E4E37F09ABA555C4CDFE /* PluginConfig.swift in Sources */,
+				69C9031198272FABD5CD1AFBD929707E /* Router.swift in Sources */,
+				FD63615F21C98C0D22E8CB5CBD47284D /* TmpViewController.swift in Sources */,
+				E69C605505FC7EFDCCDBD7465FBA55D8 /* UIColor.swift in Sources */,
+				E80E5E219B1E84A1D1DB639010511436 /* UIStatusBarManager+CAPHandleTapAction.m in Sources */,
+				2FDE239BAD804068EE671142A08D9697 /* WebView.swift in Sources */,
+				2EB71B801BDE33CDC85A6A337ED7F2E4 /* WebViewAssetHandler.swift in Sources */,
+				541F2D0F7419B0A82DBD9DC1F2FB7E27 /* WebViewDelegationHandler.swift in Sources */,
+				DA91FC97ED24B2776293D8DFFA49F4B9 /* WKWebView+Capacitor.m in Sources */,
+				D45C7D4C8EF2B54341E2DF2D49240672 /* WKWebView+Capacitor.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		F30685BBAA24AEA1C38CE568BF443EEF /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				90318894AD2A599074505DBF1C581975 /* CapacitorClipboard-dummy.m in Sources */,
+				77F910973D77CA3D09E77EBE7EF865F6 /* Clipboard.swift in Sources */,
+				F8F780DD6B3565E5BABC5269110C5415 /* ClipboardPlugin.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		58DA866BD401104370BFF0B57C38827E /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			name = Capacitor;
+			target = 0ECF3D6BFCC08377AE23B027EE1D4371 /* Capacitor */;
+			targetProxy = 03E726713BD38CCAB51A3C6E98BA7701 /* PBXContainerItemProxy */;
+		};
+		6FFACD83DD64C821BD7E0A7E30477EEB /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			name = CapacitorCordova;
+			target = 400AE44335852A2D8D746557E21E8EB0 /* CapacitorCordova */;
+			targetProxy = 83585B24F277AC5CD80F8EC3306C8E05 /* PBXContainerItemProxy */;
+		};
+		8FC3F875B21ADA52C968D3D0AFA17495 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			name = CapacitorClipboard;
+			target = C94EF57F1C34467695D7894D68302781 /* CapacitorClipboard */;
+			targetProxy = 581ED0C9F072E7F82F81B83A0965D765 /* PBXContainerItemProxy */;
+		};
+		A2C0B2C73E49D262CCD85077A7314C76 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			name = CapacitorPreferences;
+			target = 2CB7081DCC537BEAD8AEDFD2CAB5112E /* CapacitorPreferences */;
+			targetProxy = F2E97C053FF774CCA53B7B872A8A8D92 /* PBXContainerItemProxy */;
+		};
+		C3B222AF589D5FE37B86492F82D4907B /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			name = Capacitor;
+			target = 0ECF3D6BFCC08377AE23B027EE1D4371 /* Capacitor */;
+			targetProxy = 62B270498893CE5A11E3A41109BD37AC /* PBXContainerItemProxy */;
+		};
+		EE0C4CCD97C796DDA94C2B74FCE69FD9 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			name = CapacitorCordova;
+			target = 400AE44335852A2D8D746557E21E8EB0 /* CapacitorCordova */;
+			targetProxy = 16F1265F09B5D2EA3A113F03528FD619 /* PBXContainerItemProxy */;
+		};
+		F31F64120D20766BA63F8C47D53395DB /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			name = Capacitor;
+			target = 0ECF3D6BFCC08377AE23B027EE1D4371 /* Capacitor */;
+			targetProxy = 477BD3413B43BEEA648A1296C5297A46 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		2B53726FFC6671BC96968FFA257DDDD6 /* Release */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 2D511F889BE7C97ABBB62A68AC3CEE66 /* CapacitorClipboard.release.xcconfig */;
+			buildSettings = {
+				ARCHS = "$(ARCHS_STANDARD_64_BIT)";
+				CLANG_ENABLE_OBJC_WEAK = NO;
+				"CODE_SIGN_IDENTITY[sdk=appletvos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=watchos*]" = "";
+				CURRENT_PROJECT_VERSION = 1;
+				DEFINES_MODULE = YES;
+				DYLIB_COMPATIBILITY_VERSION = 1;
+				DYLIB_CURRENT_VERSION = 1;
+				DYLIB_INSTALL_NAME_BASE = "@rpath";
+				ENABLE_MODULE_VERIFIER = NO;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
+				GCC_PREFIX_HEADER = "Target Support Files/CapacitorClipboard/CapacitorClipboard-prefix.pch";
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = "Target Support Files/CapacitorClipboard/CapacitorClipboard-Info.plist";
+				INSTALL_PATH = "$(LOCAL_LIBRARY_DIR)/Frameworks";
+				IPHONEOS_DEPLOYMENT_TARGET = 14.0;
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks @loader_path/Frameworks";
+				MODULEMAP_FILE = "Target Support Files/CapacitorClipboard/CapacitorClipboard.modulemap";
+				PRODUCT_MODULE_NAME = CapacitorClipboard;
+				PRODUCT_NAME = CapacitorClipboard;
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "$(inherited) ";
+				SWIFT_INSTALL_OBJC_HEADER = YES;
+				SWIFT_VERSION = 5.1;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				VALIDATE_PRODUCT = YES;
+				VERSIONING_SYSTEM = "apple-generic";
+				VERSION_INFO_PREFIX = "";
+			};
+			name = Release;
+		};
+		4BC7450F9457737EE3E637BA155B56F7 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_LOCALIZABILITY_NONLOCALIZED = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"POD_CONFIGURATION_DEBUG=1",
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 14.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRIP_INSTALLED_PRODUCT = NO;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+				SYMROOT = "${SRCROOT}/../build";
+			};
+			name = Debug;
+		};
+		503996B606068214010F2A2B638E6417 /* Release */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 76836226476D35BC62A098CF501DF10B /* Pods-App.release.xcconfig */;
+			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = NO;
+				ARCHS = "$(ARCHS_STANDARD_64_BIT)";
+				CLANG_ENABLE_OBJC_WEAK = NO;
+				"CODE_SIGN_IDENTITY[sdk=appletvos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=watchos*]" = "";
+				CURRENT_PROJECT_VERSION = 1;
+				DEFINES_MODULE = YES;
+				DYLIB_COMPATIBILITY_VERSION = 1;
+				DYLIB_CURRENT_VERSION = 1;
+				DYLIB_INSTALL_NAME_BASE = "@rpath";
+				ENABLE_MODULE_VERIFIER = NO;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
+				INFOPLIST_FILE = "Target Support Files/Pods-App/Pods-App-Info.plist";
+				INSTALL_PATH = "$(LOCAL_LIBRARY_DIR)/Frameworks";
+				IPHONEOS_DEPLOYMENT_TARGET = 14.0;
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks @loader_path/Frameworks";
+				MACH_O_TYPE = staticlib;
+				MODULEMAP_FILE = "Target Support Files/Pods-App/Pods-App.modulemap";
+				OTHER_LDFLAGS = "";
+				OTHER_LIBTOOLFLAGS = "";
+				PODS_ROOT = "$(SRCROOT)";
+				PRODUCT_BUNDLE_IDENTIFIER = "org.cocoapods.${PRODUCT_NAME:rfc1034identifier}";
+				PRODUCT_NAME = "$(TARGET_NAME:c99extidentifier)";
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				VALIDATE_PRODUCT = YES;
+				VERSIONING_SYSTEM = "apple-generic";
+				VERSION_INFO_PREFIX = "";
+			};
+			name = Release;
+		};
+		5B325A131B8EB82F3EAE2DAC28F8E1FA /* Debug */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 420396BA5F4597C613F4D429E36016F3 /* CapacitorPreferences.debug.xcconfig */;
+			buildSettings = {
+				ARCHS = "$(ARCHS_STANDARD_64_BIT)";
+				CLANG_ENABLE_OBJC_WEAK = NO;
+				"CODE_SIGN_IDENTITY[sdk=appletvos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=watchos*]" = "";
+				CURRENT_PROJECT_VERSION = 1;
+				DEFINES_MODULE = YES;
+				DYLIB_COMPATIBILITY_VERSION = 1;
+				DYLIB_CURRENT_VERSION = 1;
+				DYLIB_INSTALL_NAME_BASE = "@rpath";
+				ENABLE_MODULE_VERIFIER = NO;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
+				GCC_PREFIX_HEADER = "Target Support Files/CapacitorPreferences/CapacitorPreferences-prefix.pch";
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = "Target Support Files/CapacitorPreferences/CapacitorPreferences-Info.plist";
+				INSTALL_PATH = "$(LOCAL_LIBRARY_DIR)/Frameworks";
+				IPHONEOS_DEPLOYMENT_TARGET = 14.0;
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks @loader_path/Frameworks";
+				MODULEMAP_FILE = "Target Support Files/CapacitorPreferences/CapacitorPreferences.modulemap";
+				PRODUCT_MODULE_NAME = CapacitorPreferences;
+				PRODUCT_NAME = CapacitorPreferences;
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "$(inherited) ";
+				SWIFT_INSTALL_OBJC_HEADER = YES;
+				SWIFT_VERSION = 5.1;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				VERSIONING_SYSTEM = "apple-generic";
+				VERSION_INFO_PREFIX = "";
+			};
+			name = Debug;
+		};
+		7126EF9157ACD35C53D23668F80A241E /* Release */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = CDB41F80083B9AA0FADF2C971FC562B4 /* CapacitorPreferences.release.xcconfig */;
+			buildSettings = {
+				ARCHS = "$(ARCHS_STANDARD_64_BIT)";
+				CLANG_ENABLE_OBJC_WEAK = NO;
+				"CODE_SIGN_IDENTITY[sdk=appletvos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=watchos*]" = "";
+				CURRENT_PROJECT_VERSION = 1;
+				DEFINES_MODULE = YES;
+				DYLIB_COMPATIBILITY_VERSION = 1;
+				DYLIB_CURRENT_VERSION = 1;
+				DYLIB_INSTALL_NAME_BASE = "@rpath";
+				ENABLE_MODULE_VERIFIER = NO;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
+				GCC_PREFIX_HEADER = "Target Support Files/CapacitorPreferences/CapacitorPreferences-prefix.pch";
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = "Target Support Files/CapacitorPreferences/CapacitorPreferences-Info.plist";
+				INSTALL_PATH = "$(LOCAL_LIBRARY_DIR)/Frameworks";
+				IPHONEOS_DEPLOYMENT_TARGET = 14.0;
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks @loader_path/Frameworks";
+				MODULEMAP_FILE = "Target Support Files/CapacitorPreferences/CapacitorPreferences.modulemap";
+				PRODUCT_MODULE_NAME = CapacitorPreferences;
+				PRODUCT_NAME = CapacitorPreferences;
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "$(inherited) ";
+				SWIFT_INSTALL_OBJC_HEADER = YES;
+				SWIFT_VERSION = 5.1;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				VALIDATE_PRODUCT = YES;
+				VERSIONING_SYSTEM = "apple-generic";
+				VERSION_INFO_PREFIX = "";
+			};
+			name = Release;
+		};
+		72FFE7871E3A4BDB16DF7D380870A1D2 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = A6CD4F06A434D6953CF39EB81FF96AB1 /* CapacitorCordova.debug.xcconfig */;
+			buildSettings = {
+				ARCHS = "$(ARCHS_STANDARD_64_BIT)";
+				CLANG_ENABLE_OBJC_WEAK = NO;
+				"CODE_SIGN_IDENTITY[sdk=appletvos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=watchos*]" = "";
+				CURRENT_PROJECT_VERSION = 1;
+				DEFINES_MODULE = YES;
+				DYLIB_COMPATIBILITY_VERSION = 1;
+				DYLIB_CURRENT_VERSION = 1;
+				DYLIB_INSTALL_NAME_BASE = "@rpath";
+				ENABLE_MODULE_VERIFIER = NO;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
+				GCC_PREFIX_HEADER = "Target Support Files/CapacitorCordova/CapacitorCordova-prefix.pch";
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = "Target Support Files/CapacitorCordova/CapacitorCordova-Info.plist";
+				INSTALL_PATH = "$(LOCAL_LIBRARY_DIR)/Frameworks";
+				IPHONEOS_DEPLOYMENT_TARGET = 14.0;
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks @loader_path/Frameworks";
+				MODULEMAP_FILE = "Target Support Files/CapacitorCordova/CapacitorCordova.modulemap";
+				PRODUCT_MODULE_NAME = Cordova;
+				PRODUCT_NAME = Cordova;
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "$(inherited) ";
+				SWIFT_INSTALL_OBJC_HEADER = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				VERSIONING_SYSTEM = "apple-generic";
+				VERSION_INFO_PREFIX = "";
+			};
+			name = Debug;
+		};
+		772A8C0E1D977ACA3E4624F5B91A2A02 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = D0DC3518A162C2554166EF5359170385 /* CapacitorClipboard.debug.xcconfig */;
+			buildSettings = {
+				ARCHS = "$(ARCHS_STANDARD_64_BIT)";
+				CLANG_ENABLE_OBJC_WEAK = NO;
+				"CODE_SIGN_IDENTITY[sdk=appletvos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=watchos*]" = "";
+				CURRENT_PROJECT_VERSION = 1;
+				DEFINES_MODULE = YES;
+				DYLIB_COMPATIBILITY_VERSION = 1;
+				DYLIB_CURRENT_VERSION = 1;
+				DYLIB_INSTALL_NAME_BASE = "@rpath";
+				ENABLE_MODULE_VERIFIER = NO;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
+				GCC_PREFIX_HEADER = "Target Support Files/CapacitorClipboard/CapacitorClipboard-prefix.pch";
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = "Target Support Files/CapacitorClipboard/CapacitorClipboard-Info.plist";
+				INSTALL_PATH = "$(LOCAL_LIBRARY_DIR)/Frameworks";
+				IPHONEOS_DEPLOYMENT_TARGET = 14.0;
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks @loader_path/Frameworks";
+				MODULEMAP_FILE = "Target Support Files/CapacitorClipboard/CapacitorClipboard.modulemap";
+				PRODUCT_MODULE_NAME = CapacitorClipboard;
+				PRODUCT_NAME = CapacitorClipboard;
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "$(inherited) ";
+				SWIFT_INSTALL_OBJC_HEADER = YES;
+				SWIFT_VERSION = 5.1;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				VERSIONING_SYSTEM = "apple-generic";
+				VERSION_INFO_PREFIX = "";
+			};
+			name = Debug;
+		};
+		8B5A46FF8D3C1289CDEE3BAFACABCD2A /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_LOCALIZABILITY_NONLOCALIZED = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"POD_CONFIGURATION_RELEASE=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 14.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRIP_INSTALLED_PRODUCT = NO;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.0;
+				SYMROOT = "${SRCROOT}/../build";
+			};
+			name = Release;
+		};
+		9FEF834264C517E84E1F70CFBEF8B9DE /* Release */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 5D4BFA0A258B910C95EA4C7A693CA070 /* Capacitor.release.xcconfig */;
+			buildSettings = {
+				ARCHS = "$(ARCHS_STANDARD_64_BIT)";
+				CLANG_ENABLE_OBJC_WEAK = NO;
+				"CODE_SIGN_IDENTITY[sdk=appletvos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=watchos*]" = "";
+				CURRENT_PROJECT_VERSION = 1;
+				DEFINES_MODULE = YES;
+				DYLIB_COMPATIBILITY_VERSION = 1;
+				DYLIB_CURRENT_VERSION = 1;
+				DYLIB_INSTALL_NAME_BASE = "@rpath";
+				ENABLE_MODULE_VERIFIER = NO;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
+				GCC_PREFIX_HEADER = "Target Support Files/Capacitor/Capacitor-prefix.pch";
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = "Target Support Files/Capacitor/Capacitor-Info.plist";
+				INSTALL_PATH = "$(LOCAL_LIBRARY_DIR)/Frameworks";
+				IPHONEOS_DEPLOYMENT_TARGET = 14.0;
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks @loader_path/Frameworks";
+				MODULEMAP_FILE = "Target Support Files/Capacitor/Capacitor.modulemap";
+				PRODUCT_MODULE_NAME = Capacitor;
+				PRODUCT_NAME = Capacitor;
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "$(inherited) ";
+				SWIFT_INSTALL_OBJC_HEADER = YES;
+				SWIFT_VERSION = 5.1;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				VALIDATE_PRODUCT = YES;
+				VERSIONING_SYSTEM = "apple-generic";
+				VERSION_INFO_PREFIX = "";
+			};
+			name = Release;
+		};
+		B7A6333664E55E414E4BD23ED2E11F39 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 09209143938B2386BB3906033655559D /* Pods-App.debug.xcconfig */;
+			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = NO;
+				ARCHS = "$(ARCHS_STANDARD_64_BIT)";
+				CLANG_ENABLE_OBJC_WEAK = NO;
+				"CODE_SIGN_IDENTITY[sdk=appletvos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=watchos*]" = "";
+				CURRENT_PROJECT_VERSION = 1;
+				DEFINES_MODULE = YES;
+				DYLIB_COMPATIBILITY_VERSION = 1;
+				DYLIB_CURRENT_VERSION = 1;
+				DYLIB_INSTALL_NAME_BASE = "@rpath";
+				ENABLE_MODULE_VERIFIER = NO;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
+				INFOPLIST_FILE = "Target Support Files/Pods-App/Pods-App-Info.plist";
+				INSTALL_PATH = "$(LOCAL_LIBRARY_DIR)/Frameworks";
+				IPHONEOS_DEPLOYMENT_TARGET = 14.0;
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks @loader_path/Frameworks";
+				MACH_O_TYPE = staticlib;
+				MODULEMAP_FILE = "Target Support Files/Pods-App/Pods-App.modulemap";
+				OTHER_LDFLAGS = "";
+				OTHER_LIBTOOLFLAGS = "";
+				PODS_ROOT = "$(SRCROOT)";
+				PRODUCT_BUNDLE_IDENTIFIER = "org.cocoapods.${PRODUCT_NAME:rfc1034identifier}";
+				PRODUCT_NAME = "$(TARGET_NAME:c99extidentifier)";
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				VERSIONING_SYSTEM = "apple-generic";
+				VERSION_INFO_PREFIX = "";
+			};
+			name = Debug;
+		};
+		F960D4D698EBD681D3FB04A1D52F7B6A /* Release */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = A20C8E1A5D6F05341CC2335AA8E83F61 /* CapacitorCordova.release.xcconfig */;
+			buildSettings = {
+				ARCHS = "$(ARCHS_STANDARD_64_BIT)";
+				CLANG_ENABLE_OBJC_WEAK = NO;
+				"CODE_SIGN_IDENTITY[sdk=appletvos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=watchos*]" = "";
+				CURRENT_PROJECT_VERSION = 1;
+				DEFINES_MODULE = YES;
+				DYLIB_COMPATIBILITY_VERSION = 1;
+				DYLIB_CURRENT_VERSION = 1;
+				DYLIB_INSTALL_NAME_BASE = "@rpath";
+				ENABLE_MODULE_VERIFIER = NO;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
+				GCC_PREFIX_HEADER = "Target Support Files/CapacitorCordova/CapacitorCordova-prefix.pch";
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = "Target Support Files/CapacitorCordova/CapacitorCordova-Info.plist";
+				INSTALL_PATH = "$(LOCAL_LIBRARY_DIR)/Frameworks";
+				IPHONEOS_DEPLOYMENT_TARGET = 14.0;
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks @loader_path/Frameworks";
+				MODULEMAP_FILE = "Target Support Files/CapacitorCordova/CapacitorCordova.modulemap";
+				PRODUCT_MODULE_NAME = Cordova;
+				PRODUCT_NAME = Cordova;
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "$(inherited) ";
+				SWIFT_INSTALL_OBJC_HEADER = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				VALIDATE_PRODUCT = YES;
+				VERSIONING_SYSTEM = "apple-generic";
+				VERSION_INFO_PREFIX = "";
+			};
+			name = Release;
+		};
+		FD7936881E5F08C869D92AB978B3501D /* Debug */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 079402C2CC30054543580DFF37A73B92 /* Capacitor.debug.xcconfig */;
+			buildSettings = {
+				ARCHS = "$(ARCHS_STANDARD_64_BIT)";
+				CLANG_ENABLE_OBJC_WEAK = NO;
+				"CODE_SIGN_IDENTITY[sdk=appletvos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=watchos*]" = "";
+				CURRENT_PROJECT_VERSION = 1;
+				DEFINES_MODULE = YES;
+				DYLIB_COMPATIBILITY_VERSION = 1;
+				DYLIB_CURRENT_VERSION = 1;
+				DYLIB_INSTALL_NAME_BASE = "@rpath";
+				ENABLE_MODULE_VERIFIER = NO;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
+				GCC_PREFIX_HEADER = "Target Support Files/Capacitor/Capacitor-prefix.pch";
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = "Target Support Files/Capacitor/Capacitor-Info.plist";
+				INSTALL_PATH = "$(LOCAL_LIBRARY_DIR)/Frameworks";
+				IPHONEOS_DEPLOYMENT_TARGET = 14.0;
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks @loader_path/Frameworks";
+				MODULEMAP_FILE = "Target Support Files/Capacitor/Capacitor.modulemap";
+				PRODUCT_MODULE_NAME = Capacitor;
+				PRODUCT_NAME = Capacitor;
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "$(inherited) ";
+				SWIFT_INSTALL_OBJC_HEADER = YES;
+				SWIFT_VERSION = 5.1;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				VERSIONING_SYSTEM = "apple-generic";
+				VERSION_INFO_PREFIX = "";
+			};
+			name = Debug;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		1358F1177FC46BA6C6E04FEEDC769D46 /* Build configuration list for PBXNativeTarget "Capacitor" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				FD7936881E5F08C869D92AB978B3501D /* Debug */,
+				9FEF834264C517E84E1F70CFBEF8B9DE /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		1E1036F3BCD5E3955B5CBED7EE92D471 /* Build configuration list for PBXNativeTarget "CapacitorClipboard" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				772A8C0E1D977ACA3E4624F5B91A2A02 /* Debug */,
+				2B53726FFC6671BC96968FFA257DDDD6 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		4821239608C13582E20E6DA73FD5F1F9 /* Build configuration list for PBXProject "Pods" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				4BC7450F9457737EE3E637BA155B56F7 /* Debug */,
+				8B5A46FF8D3C1289CDEE3BAFACABCD2A /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		673F8A01476CDA6A805C49C6578743D9 /* Build configuration list for PBXNativeTarget "CapacitorPreferences" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				5B325A131B8EB82F3EAE2DAC28F8E1FA /* Debug */,
+				7126EF9157ACD35C53D23668F80A241E /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		8481A6F74442226E9BA573BC1B5CEDC8 /* Build configuration list for PBXNativeTarget "CapacitorCordova" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				72FFE7871E3A4BDB16DF7D380870A1D2 /* Debug */,
+				F960D4D698EBD681D3FB04A1D52F7B6A /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		97025748CCF7B9AC0E8408EA641E67D8 /* Build configuration list for PBXNativeTarget "Pods-App" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				B7A6333664E55E414E4BD23ED2E11F39 /* Debug */,
+				503996B606068214010F2A2B638E6417 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = BFDFE7DC352907FC980B868725387E98 /* Project object */;
+}

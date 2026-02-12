@@ -1,0 +1,10 @@
+{
+	"appId": "com.deep.personality",
+	"appName": "Deep Personality",
+	"webDir": "out",
+	"bundledWebRuntime": false,
+	"packageClassList": [
+		"ClipboardPlugin",
+		"PreferencesPlugin"
+	]
+}
